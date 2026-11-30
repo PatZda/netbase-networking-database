@@ -1,0 +1,330 @@
+{
+  "@@locale": "pt_BR",
+  "appTitle": "NetBase",
+  "home": "Início",
+  "addContact": "Adicionar contato",
+  "editContact": "Editar contato",
+  "tags": "Tags",
+  "settings": "Configurações",
+  "appearance": "Aparência",
+  "language": "Idioma",
+  "systemDefault": "Padrão do sistema",
+  "followsDeviceLanguage": "Usa o idioma do dispositivo",
+  "darkMode": "Modo escuro",
+  "enabled": "Ativado",
+  "disabled": "Desativado",
+  "xlsxExportStyle": "Estilo de exportação XLSX",
+  "premiumAppearance": "Aparência premium",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Conectar ao Google Drive",
+  "createBackupAndEnableAutoBackup": "Criar arquivo de backup e ativar Backup automático",
+  "googleDriveError": "Erro do Google Drive",
+  "googleDriveConnected": "Google Drive conectado",
+  "connectedAccount": "Conta conectada",
+  "autoBackup": "Backup automático",
+  "backupNow": "Fazer backup agora",
+  "saveCurrentXlsxToGoogleDrive": "Salvar o XLSX atual no Google Drive",
+  "restoreFromGoogleDrive": "Restaurar do Google Drive",
+  "importNewestXlsxFromGoogleDrive": "Importar o XLSX mais recente do Google Drive",
+  "disconnectGoogleDrive": "Desconectar Google Drive",
+  "turnsOffAutoBackup": "Desativa o Backup automático neste dispositivo",
+  "lastDriveWarning": "Último aviso do Drive",
+  "dataManagement": "Gerenciamento de dados",
+  "exportContacts": "Exportar contatos",
+  "importContacts": "Importar contatos",
+  "saveXlsxToLocalNetBaseFolder": "Salvar XLSX na pasta local NetBase",
+  "importLatestXlsxFromNetBaseFolder": "Importar o XLSX mais recente da pasta NetBase",
+  "statistics": "Estatísticas",
+  "totalContacts": "Total de contatos",
+  "favoriteContacts": "Contatos favoritos",
+  "totalTags": "Total de tags",
+  "about": "Sobre",
+  "appVersion": "Versão do app",
+  "privacyPolicy": "Política de privacidade",
+  "helpAndSupport": "Ajuda e suporte",
+  "privacyPolicyBody": "Política de privacidade da NetBase\n\n1. Coleta de dados\nA NetBase armazena suas informações de contato localmente no seu dispositivo. Não coletamos nem transmitimos seus dados pessoais para servidores externos.\n\n2. Armazenamento de dados\nTodos os dados de contatos são armazenados localmente usando um banco de dados SQLite. O backup opcional no Google Drive exige seu consentimento explícito.\n\n3. Permissões\nO app pode solicitar permissões para contatos, armazenamento e câmera para oferecer todas as funcionalidades.\n\n4. Serviços de terceiros\nA integração com o Google Drive é opcional e segue a política de privacidade do Google.",
+  "helpAndSupportBody": "Ajuda da NetBase\n\nPrimeiros passos:\n• Toque no botão + para adicionar seu primeiro contato\n• Use tags para organizar contatos por interesses ou grupos\n• Deslize um contato para a esquerda para marcá-lo como favorito\n• Deslize um contato para a direita para excluí-lo\n\nRecursos:\n• Pesquise contatos por nome, e-mail ou telefone\n• Filtre por categorias e tags\n• Suporte a tema claro e escuro\n• Armazenamento local de dados para mais privacidade\n\nPrecisa de mais ajuda?\nEntre em contato pelo pat.zdziabek@gmail.com",
+  "cancel": "Cancelar",
+  "ok": "OK",
+  "delete": "Excluir",
+  "close": "Fechar",
+  "edit": "Editar",
+  "share": "Compartilhar",
+  "save": "Salvar",
+  "retry": "Tentar novamente",
+  "undo": "Desfazer",
+  "favorite": "Favorito",
+  "unfavorite": "Remover dos favoritos",
+  "chooseFile": "Escolher arquivo",
+  "importLatest": "Importar mais recente",
+  "export": "Exportar",
+  "import": "Importar",
+  "contactsCount": "{count, plural, =0{0 contatos} =1{1 contato} other{{count} contatos}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "Pesquisar contatos...",
+  "clearSearch": "Limpar pesquisa",
+  "showAllContacts": "Mostrar todos os contatos",
+  "showFavoritesOnly": "Mostrar apenas favoritos",
+  "errorLoadingContacts": "Erro ao carregar contatos",
+  "noContactsFound": "Nenhum contato encontrado",
+  "noContactsYet": "Ainda não há contatos",
+  "tryAdjustingFilters": "Tente ajustar os filtros",
+  "addFirstContactToStart": "Adicione seu primeiro contato para começar",
+  "contactDeleted": "{name} excluído",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{{name} atualizado} false{{name} adicionado com sucesso} other{{name} salvo}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{Não foi possível atualizar o contato: {error}} false{Não foi possível adicionar o contato: {error}} other{Não foi possível salvar o contato: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "Informações básicas",
+  "contactInformation": "Informações de contato",
+  "socialMedia": "Redes sociais",
+  "noSocialLinksAdded": "Nenhum link social adicionado",
+  "addSocialLink": "Adicionar link social",
+  "editSocialLink": "Editar link social",
+  "platform": "Plataforma",
+  "customPlatformName": "Nome personalizado da plataforma",
+  "profileUrl": "URL do perfil",
+  "urlCannotBeEmpty": "A URL não pode ficar vazia",
+  "other": "Outro",
+  "workInformation": "Informações profissionais",
+  "organization": "Organização",
+  "additionalInformation": "Informações adicionais",
+  "addToFavorites": "Adicionar aos favoritos",
+  "removeFromFavorites": "Remover dos favoritos",
+  "addedToFavorites": "Adicionado aos favoritos",
+  "removedFromFavorites": "Removido dos favoritos",
+  "copiedToClipboard": "Copiado para a área de transferência",
+  "contactCopiedToClipboard": "Contato copiado para a área de transferência",
+  "firstName": "Nome",
+  "lastName": "Sobrenome",
+  "phone": "Telefone",
+  "email": "E-mail",
+  "address": "Endereço",
+  "website": "Site",
+  "company": "Empresa",
+  "jobTitle": "Cargo",
+  "category": "Categoria",
+  "categories": "Categorias",
+  "notes": "Notas",
+  "saveContact": "Salvar contato",
+  "saveChanges": "Salvar alterações",
+  "savingContact": "Salvando contato...",
+  "savingChanges": "Salvando alterações...",
+  "firstNameRequired": "O nome é obrigatório",
+  "invalidEmail": "Digite um e-mail válido",
+  "invalidWebsite": "Digite um site válido",
+  "contactUpdated": "Contato atualizado",
+  "contactSaved": "Contato salvo",
+  "failedToSaveContact": "Não foi possível salvar o contato",
+  "deleteContact": "Excluir contato",
+  "confirmDeleteContact": "Tem certeza de que deseja excluir {name}?",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "Pesquisar tags...",
+  "createTag": "Criar tag",
+  "editTag": "Editar tag",
+  "tagName": "Nome da tag",
+  "enterTagName": "Digite o nome da tag",
+  "tagNameRequired": "O nome da tag é obrigatório",
+  "tagNameTooLong": "O nome da tag deve ter no máximo 50 caracteres",
+  "color": "Cor",
+  "tagPreview": "Prévia da tag",
+  "update": "Atualizar",
+  "tagCreated": "Tag \"{name}\" criada",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "Tag \"{name}\" atualizada",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "Tag \"{name}\" excluída",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "Não foi possível criar a tag: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "Não foi possível atualizar a tag: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "Não foi possível excluir a tag: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "Excluir tag",
+  "confirmDeleteTag": "Tem certeza de que deseja excluir \"{name}\"?",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "Esta tag é usada por {count, plural, =1{1 contato} other{{count} contatos}}. Ela será removida de todos os contatos.",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "Ainda não há tags",
+  "noTagsFound": "Nenhuma tag encontrada",
+  "createFirstTag": "Crie sua primeira tag para organizar contatos",
+  "tryDifferentSearch": "Tente outro termo de pesquisa",
+  "tagContactCount": "{count, plural, =0{0 contatos} =1{1 contato} other{{count} contatos}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "Pesquisar ou criar tags",
+  "selectedTags": "Tags selecionadas",
+  "availableTags": "Tags disponíveis",
+  "createTagNamed": "Criar \"{name}\"",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "Pessoal",
+  "categoryWork": "Trabalho",
+  "categoryFamily": "Família",
+  "categoryFriends": "Amigos",
+  "categoryBusiness": "Negócios",
+  "xlsxExportStylePremium": "Estilo de exportação XLSX (premium)",
+  "xlsxStyleStandardLight": "Claro padrão",
+  "xlsxStyleDarkMode": "Modo escuro",
+  "xlsxStyleCorporateBlue": "Azul corporativo",
+  "xlsxStyleEmeraldGreen": "Verde esmeralda",
+  "xlsxStyleMidnightPurple": "Roxo meia-noite",
+  "xlsxStyleOceanTeal": "Verde-petróleo oceano",
+  "xlsxStyleRoseGold": "Ouro rosé",
+  "exportContactsDialog": "A NetBase vai salvar um arquivo Excel (.xlsx) em:\n\nAndroid: Downloads/NetBase\niPhone: Arquivos > No Meu iPhone > NetBase > NetBase\n\nO arquivo contém as abas Contacts e Tags.",
+  "importContactsDialog": "Importe o arquivo Excel (.xlsx) mais recente da pasta local NetBase.\n\nAndroid: Downloads/NetBase\niPhone: Arquivos > No Meu iPhone > NetBase > NetBase\n\nVocê também pode escolher manualmente um arquivo XLSX específico.",
+  "exportingContacts": "Exportando contatos...",
+  "importingContacts": "Importando contatos...",
+  "contactsExportedTo": "Contatos exportados para {path}",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "Falha na exportação: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "Falha na importação: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "Resultados da importação",
+  "totalContactsProcessed": "Total de contatos processados: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "Importados com sucesso: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "Erros: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "Detalhes do erro:",
+  "andMoreErrors": "... e mais {count} erros",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "Importação concluída: {success}/{total} contatos importados",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

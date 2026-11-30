@@ -1,0 +1,330 @@
+{
+  "@@locale": "hi",
+  "appTitle": "NetBase",
+  "home": "होम",
+  "addContact": "संपर्क जोड़ें",
+  "editContact": "संपर्क संपादित करें",
+  "tags": "टैग",
+  "settings": "सेटिंग्स",
+  "appearance": "दिखावट",
+  "language": "भाषा",
+  "systemDefault": "सिस्टम डिफ़ॉल्ट",
+  "followsDeviceLanguage": "आपके डिवाइस की भाषा का उपयोग करता है",
+  "darkMode": "डार्क मोड",
+  "enabled": "चालू",
+  "disabled": "बंद",
+  "xlsxExportStyle": "XLSX एक्सपोर्ट शैली",
+  "premiumAppearance": "प्रीमियम दिखावट",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Google Drive से कनेक्ट करें",
+  "createBackupAndEnableAutoBackup": "बैकअप फ़ाइल बनाएं और ऑटो बैकअप चालू करें",
+  "googleDriveError": "Google Drive त्रुटि",
+  "googleDriveConnected": "Google Drive कनेक्ट है",
+  "connectedAccount": "कनेक्ट किया गया खाता",
+  "autoBackup": "ऑटो बैकअप",
+  "backupNow": "अभी बैकअप लें",
+  "saveCurrentXlsxToGoogleDrive": "मौजूदा XLSX को Google Drive में सेव करें",
+  "restoreFromGoogleDrive": "Google Drive से रीस्टोर करें",
+  "importNewestXlsxFromGoogleDrive": "Google Drive से नवीनतम XLSX इम्पोर्ट करें",
+  "disconnectGoogleDrive": "Google Drive डिसकनेक्ट करें",
+  "turnsOffAutoBackup": "इस डिवाइस पर ऑटो बैकअप बंद करता है",
+  "lastDriveWarning": "पिछली Drive चेतावनी",
+  "dataManagement": "डेटा प्रबंधन",
+  "exportContacts": "संपर्क एक्सपोर्ट करें",
+  "importContacts": "संपर्क इम्पोर्ट करें",
+  "saveXlsxToLocalNetBaseFolder": "XLSX को स्थानीय NetBase फ़ोल्डर में सेव करें",
+  "importLatestXlsxFromNetBaseFolder": "NetBase फ़ोल्डर से नवीनतम XLSX इम्पोर्ट करें",
+  "statistics": "आंकड़े",
+  "totalContacts": "कुल संपर्क",
+  "favoriteContacts": "पसंदीदा संपर्क",
+  "totalTags": "कुल टैग",
+  "about": "ऐप के बारे में",
+  "appVersion": "ऐप संस्करण",
+  "privacyPolicy": "गोपनीयता नीति",
+  "helpAndSupport": "सहायता और समर्थन",
+  "privacyPolicyBody": "NetBase गोपनीयता नीति\n\n1. डेटा संग्रह\nNetBase आपकी संपर्क जानकारी को आपके डिवाइस पर स्थानीय रूप से सेव करता है। हम आपका व्यक्तिगत डेटा न तो एकत्र करते हैं और न ही बाहरी सर्वरों पर भेजते हैं।\n\n2. डेटा संग्रहण\nसभी संपर्क डेटा SQLite डेटाबेस का उपयोग करके स्थानीय रूप से सेव किया जाता है। वैकल्पिक Google Drive बैकअप के लिए आपकी स्पष्ट सहमति आवश्यक है।\n\n3. अनुमतियां\nऐप पूरी कार्यक्षमता देने के लिए संपर्क, स्टोरेज और कैमरा की अनुमतियां मांग सकता है।\n\n4. तृतीय-पक्ष सेवाएं\nGoogle Drive एकीकरण वैकल्पिक है और Google की गोपनीयता नीति का पालन करता है।",
+  "helpAndSupportBody": "NetBase सहायता\n\nशुरू करना:\n• अपना पहला संपर्क जोड़ने के लिए + बटन पर टैप करें\n• रुचियों या समूहों के अनुसार संपर्क व्यवस्थित करने के लिए टैग का उपयोग करें\n• किसी संपर्क को पसंदीदा बनाने के लिए बाईं ओर स्वाइप करें\n• संपर्क हटाने के लिए दाईं ओर स्वाइप करें\n\nसुविधाएं:\n• नाम, ईमेल या फोन से संपर्क खोजें\n• श्रेणियों और टैग के आधार पर फ़िल्टर करें\n• डार्क/लाइट थीम समर्थन\n• गोपनीयता के लिए स्थानीय डेटा संग्रहण\n\nऔर सहायता चाहिए?\npat.zdziabek@gmail.com पर संपर्क करें",
+  "cancel": "रद्द करें",
+  "ok": "ठीक है",
+  "delete": "हटाएं",
+  "close": "बंद करें",
+  "edit": "संपादित करें",
+  "share": "शेयर करें",
+  "save": "सेव करें",
+  "retry": "फिर कोशिश करें",
+  "undo": "पूर्ववत करें",
+  "favorite": "पसंदीदा",
+  "unfavorite": "पसंदीदा से हटाएं",
+  "chooseFile": "फ़ाइल चुनें",
+  "importLatest": "नवीनतम इम्पोर्ट करें",
+  "export": "एक्सपोर्ट",
+  "import": "इम्पोर्ट",
+  "contactsCount": "{count, plural, =0{0 संपर्क} =1{1 संपर्क} other{{count} संपर्क}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "संपर्क खोजें...",
+  "clearSearch": "खोज साफ़ करें",
+  "showAllContacts": "सभी संपर्क दिखाएं",
+  "showFavoritesOnly": "सिर्फ पसंदीदा दिखाएं",
+  "errorLoadingContacts": "संपर्क लोड करने में त्रुटि",
+  "noContactsFound": "कोई संपर्क नहीं मिला",
+  "noContactsYet": "अभी कोई संपर्क नहीं है",
+  "tryAdjustingFilters": "फ़िल्टर बदलकर देखें",
+  "addFirstContactToStart": "शुरू करने के लिए अपना पहला संपर्क जोड़ें",
+  "contactDeleted": "{name} हटाया गया",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{{name} अपडेट किया गया} false{{name} सफलतापूर्वक जोड़ा गया} other{{name} सेव किया गया}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{संपर्क अपडेट नहीं हो सका: {error}} false{संपर्क जोड़ा नहीं जा सका: {error}} other{संपर्क सेव नहीं हो सका: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "मूल जानकारी",
+  "contactInformation": "संपर्क जानकारी",
+  "socialMedia": "सोशल मीडिया",
+  "noSocialLinksAdded": "कोई सोशल लिंक नहीं जोड़ा गया",
+  "addSocialLink": "सोशल लिंक जोड़ें",
+  "editSocialLink": "सोशल लिंक संपादित करें",
+  "platform": "प्लैटफ़ॉर्म",
+  "customPlatformName": "कस्टम प्लैटफ़ॉर्म नाम",
+  "profileUrl": "प्रोफ़ाइल URL",
+  "urlCannotBeEmpty": "URL खाली नहीं हो सकता",
+  "other": "अन्य",
+  "workInformation": "कार्य जानकारी",
+  "organization": "संगठन",
+  "additionalInformation": "अतिरिक्त जानकारी",
+  "addToFavorites": "पसंदीदा में जोड़ें",
+  "removeFromFavorites": "पसंदीदा से हटाएं",
+  "addedToFavorites": "पसंदीदा में जोड़ा गया",
+  "removedFromFavorites": "पसंदीदा से हटाया गया",
+  "copiedToClipboard": "क्लिपबोर्ड में कॉपी किया गया",
+  "contactCopiedToClipboard": "संपर्क क्लिपबोर्ड में कॉपी किया गया",
+  "firstName": "पहला नाम",
+  "lastName": "अंतिम नाम",
+  "phone": "फोन",
+  "email": "ईमेल",
+  "address": "पता",
+  "website": "वेबसाइट",
+  "company": "कंपनी",
+  "jobTitle": "पद",
+  "category": "श्रेणी",
+  "categories": "श्रेणियां",
+  "notes": "नोट्स",
+  "saveContact": "संपर्क सेव करें",
+  "saveChanges": "बदलाव सेव करें",
+  "savingContact": "संपर्क सेव हो रहा है...",
+  "savingChanges": "बदलाव सेव हो रहे हैं...",
+  "firstNameRequired": "पहला नाम आवश्यक है",
+  "invalidEmail": "कृपया मान्य ईमेल दर्ज करें",
+  "invalidWebsite": "कृपया मान्य वेबसाइट दर्ज करें",
+  "contactUpdated": "संपर्क अपडेट किया गया",
+  "contactSaved": "संपर्क सेव किया गया",
+  "failedToSaveContact": "संपर्क सेव नहीं हो सका",
+  "deleteContact": "संपर्क हटाएं",
+  "confirmDeleteContact": "क्या आप वाकई {name} को हटाना चाहते हैं?",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "टैग खोजें...",
+  "createTag": "टैग बनाएं",
+  "editTag": "टैग संपादित करें",
+  "tagName": "टैग नाम",
+  "enterTagName": "टैग नाम दर्ज करें",
+  "tagNameRequired": "टैग नाम आवश्यक है",
+  "tagNameTooLong": "टैग नाम 50 अक्षरों या उससे कम का होना चाहिए",
+  "color": "रंग",
+  "tagPreview": "टैग पूर्वावलोकन",
+  "update": "अपडेट करें",
+  "tagCreated": "टैग \"{name}\" बनाया गया",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "टैग \"{name}\" अपडेट किया गया",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "टैग \"{name}\" हटाया गया",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "टैग बनाया नहीं जा सका: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "टैग अपडेट नहीं हो सका: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "टैग हटाया नहीं जा सका: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "टैग हटाएं",
+  "confirmDeleteTag": "क्या आप वाकई \"{name}\" को हटाना चाहते हैं?",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "यह टैग {count, plural, =1{1 संपर्क} other{{count} संपर्क}} में उपयोग हो रहा है। इसे सभी संपर्कों से हटा दिया जाएगा।",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "अभी कोई टैग नहीं है",
+  "noTagsFound": "कोई टैग नहीं मिला",
+  "createFirstTag": "संपर्क व्यवस्थित करने के लिए अपना पहला टैग बनाएं",
+  "tryDifferentSearch": "कोई दूसरा खोज शब्द आज़माएं",
+  "tagContactCount": "{count, plural, =0{0 संपर्क} =1{1 संपर्क} other{{count} संपर्क}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "टैग खोजें या बनाएं",
+  "selectedTags": "चुने गए टैग",
+  "availableTags": "उपलब्ध टैग",
+  "createTagNamed": "\"{name}\" बनाएं",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "व्यक्तिगत",
+  "categoryWork": "काम",
+  "categoryFamily": "परिवार",
+  "categoryFriends": "दोस्त",
+  "categoryBusiness": "व्यवसाय",
+  "xlsxExportStylePremium": "XLSX एक्सपोर्ट शैली (प्रीमियम)",
+  "xlsxStyleStandardLight": "मानक लाइट",
+  "xlsxStyleDarkMode": "डार्क मोड",
+  "xlsxStyleCorporateBlue": "कॉर्पोरेट ब्लू",
+  "xlsxStyleEmeraldGreen": "एमराल्ड ग्रीन",
+  "xlsxStyleMidnightPurple": "मिडनाइट पर्पल",
+  "xlsxStyleOceanTeal": "ओशन टील",
+  "xlsxStyleRoseGold": "रोज़ गोल्ड",
+  "exportContactsDialog": "NetBase Excel (.xlsx) फ़ाइल को यहां सेव करेगा:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nफ़ाइल में Contacts और Tags शीट शामिल होंगी।",
+  "importContactsDialog": "स्थानीय NetBase फ़ोल्डर से नवीनतम Excel (.xlsx) फ़ाइल इम्पोर्ट करें।\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nआप किसी खास XLSX फ़ाइल को मैन्युअल रूप से भी चुन सकते हैं।",
+  "exportingContacts": "संपर्क एक्सपोर्ट हो रहे हैं...",
+  "importingContacts": "संपर्क इम्पोर्ट हो रहे हैं...",
+  "contactsExportedTo": "संपर्क {path} में एक्सपोर्ट किए गए",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "एक्सपोर्ट विफल: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "इम्पोर्ट विफल: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "इम्पोर्ट परिणाम",
+  "totalContactsProcessed": "प्रोसेस किए गए कुल संपर्क: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "सफलतापूर्वक इम्पोर्ट हुए: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "त्रुटियां: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "त्रुटि विवरण:",
+  "andMoreErrors": "... और {count} त्रुटियां",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "इम्पोर्ट पूरा हुआ: {success}/{total} संपर्क इम्पोर्ट हुए",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

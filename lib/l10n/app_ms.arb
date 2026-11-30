@@ -1,0 +1,330 @@
+{
+  "@@locale": "ms",
+  "appTitle": "NetBase",
+  "home": "Utama",
+  "addContact": "Tambah Kenalan",
+  "editContact": "Edit Kenalan",
+  "tags": "Tag",
+  "settings": "Tetapan",
+  "appearance": "Paparan",
+  "language": "Bahasa",
+  "systemDefault": "Lalai sistem",
+  "followsDeviceLanguage": "Menggunakan bahasa peranti anda",
+  "darkMode": "Mod Gelap",
+  "enabled": "Dihidupkan",
+  "disabled": "Dimatikan",
+  "xlsxExportStyle": "Gaya Eksport XLSX",
+  "premiumAppearance": "Paparan Premium",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Sambung Google Drive",
+  "createBackupAndEnableAutoBackup": "Cipta fail sandaran dan hidupkan Sandaran Automatik",
+  "googleDriveError": "Ralat Google Drive",
+  "googleDriveConnected": "Google Drive disambungkan",
+  "connectedAccount": "Akaun disambungkan",
+  "autoBackup": "Sandaran Automatik",
+  "backupNow": "Sandarkan sekarang",
+  "saveCurrentXlsxToGoogleDrive": "Simpan XLSX semasa ke Google Drive",
+  "restoreFromGoogleDrive": "Pulihkan daripada Google Drive",
+  "importNewestXlsxFromGoogleDrive": "Import XLSX terkini daripada Google Drive",
+  "disconnectGoogleDrive": "Putuskan sambungan Google Drive",
+  "turnsOffAutoBackup": "Mematikan Sandaran Automatik pada peranti ini",
+  "lastDriveWarning": "Amaran Drive terakhir",
+  "dataManagement": "Pengurusan Data",
+  "exportContacts": "Eksport Kenalan",
+  "importContacts": "Import Kenalan",
+  "saveXlsxToLocalNetBaseFolder": "Simpan XLSX ke folder NetBase setempat",
+  "importLatestXlsxFromNetBaseFolder": "Import XLSX terkini daripada folder NetBase",
+  "statistics": "Statistik",
+  "totalContacts": "Jumlah Kenalan",
+  "favoriteContacts": "Kenalan Kegemaran",
+  "totalTags": "Jumlah Tag",
+  "about": "Tentang",
+  "appVersion": "Versi Aplikasi",
+  "privacyPolicy": "Dasar Privasi",
+  "helpAndSupport": "Bantuan & Sokongan",
+  "privacyPolicyBody": "Dasar Privasi NetBase\n\n1. Pengumpulan Data\nNetBase menyimpan maklumat kenalan anda secara setempat pada peranti anda. Kami tidak mengumpul atau menghantar data peribadi anda ke pelayan luar.\n\n2. Storan Data\nSemua data kenalan disimpan secara setempat menggunakan pangkalan data SQLite. Sandaran Google Drive pilihan memerlukan persetujuan jelas daripada anda.\n\n3. Kebenaran\nAplikasi mungkin meminta kebenaran untuk kenalan, storan dan kamera bagi menyediakan fungsi penuh.\n\n4. Perkhidmatan Pihak Ketiga\nIntegrasi Google Drive adalah pilihan dan mengikut dasar privasi Google.",
+  "helpAndSupportBody": "Bantuan NetBase\n\nBermula:\n• Ketik butang + untuk menambah kenalan pertama anda\n• Gunakan tag untuk menyusun kenalan mengikut minat atau kumpulan\n• Leret kenalan ke kiri untuk menandakannya sebagai kegemaran\n• Leret kenalan ke kanan untuk memadamkannya\n\nCiri-ciri:\n• Cari kenalan mengikut nama, e-mel atau telefon\n• Tapis mengikut kategori dan tag\n• Sokongan tema gelap/cerah\n• Storan data setempat untuk privasi\n\nPerlukan bantuan lanjut?\nHubungi kami di pat.zdziabek@gmail.com",
+  "cancel": "Batal",
+  "ok": "OK",
+  "delete": "Padam",
+  "close": "Tutup",
+  "edit": "Edit",
+  "share": "Kongsi",
+  "save": "Simpan",
+  "retry": "Cuba lagi",
+  "undo": "Buat asal",
+  "favorite": "Kegemaran",
+  "unfavorite": "Buang daripada kegemaran",
+  "chooseFile": "Pilih Fail",
+  "importLatest": "Import Terkini",
+  "export": "Eksport",
+  "import": "Import",
+  "contactsCount": "{count, plural, =0{0 kenalan} =1{1 kenalan} other{{count} kenalan}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "Cari kenalan...",
+  "clearSearch": "Kosongkan carian",
+  "showAllContacts": "Tunjukkan semua kenalan",
+  "showFavoritesOnly": "Tunjukkan kegemaran sahaja",
+  "errorLoadingContacts": "Ralat memuatkan kenalan",
+  "noContactsFound": "Tiada kenalan ditemui",
+  "noContactsYet": "Belum ada kenalan",
+  "tryAdjustingFilters": "Cuba laraskan penapis anda",
+  "addFirstContactToStart": "Tambah kenalan pertama anda untuk bermula",
+  "contactDeleted": "{name} dipadam",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{{name} dikemas kini} false{{name} berjaya ditambah} other{{name} disimpan}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{Gagal mengemas kini kenalan: {error}} false{Gagal menambah kenalan: {error}} other{Gagal menyimpan kenalan: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "Maklumat Asas",
+  "contactInformation": "Maklumat Kenalan",
+  "socialMedia": "Media Sosial",
+  "noSocialLinksAdded": "Tiada pautan sosial ditambah",
+  "addSocialLink": "Tambah pautan sosial",
+  "editSocialLink": "Edit Pautan Sosial",
+  "platform": "Platform",
+  "customPlatformName": "Nama platform tersuai",
+  "profileUrl": "URL profil",
+  "urlCannotBeEmpty": "URL tidak boleh kosong",
+  "other": "Lain-lain",
+  "workInformation": "Maklumat Kerja",
+  "organization": "Organisasi",
+  "additionalInformation": "Maklumat Tambahan",
+  "addToFavorites": "Tambah ke kegemaran",
+  "removeFromFavorites": "Buang daripada kegemaran",
+  "addedToFavorites": "Ditambah ke kegemaran",
+  "removedFromFavorites": "Dibuang daripada kegemaran",
+  "copiedToClipboard": "Disalin ke papan klip",
+  "contactCopiedToClipboard": "Kenalan disalin ke papan klip",
+  "firstName": "Nama Pertama",
+  "lastName": "Nama Keluarga",
+  "phone": "Telefon",
+  "email": "E-mel",
+  "address": "Alamat",
+  "website": "Laman web",
+  "company": "Syarikat",
+  "jobTitle": "Jawatan",
+  "category": "Kategori",
+  "categories": "Kategori",
+  "notes": "Nota",
+  "saveContact": "Simpan Kenalan",
+  "saveChanges": "Simpan Perubahan",
+  "savingContact": "Menyimpan kenalan...",
+  "savingChanges": "Menyimpan perubahan...",
+  "firstNameRequired": "Nama pertama diperlukan",
+  "invalidEmail": "Sila masukkan e-mel yang sah",
+  "invalidWebsite": "Sila masukkan laman web yang sah",
+  "contactUpdated": "Kenalan dikemas kini",
+  "contactSaved": "Kenalan disimpan",
+  "failedToSaveContact": "Gagal menyimpan kenalan",
+  "deleteContact": "Padam Kenalan",
+  "confirmDeleteContact": "Adakah anda pasti mahu memadam {name}?",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "Cari tag...",
+  "createTag": "Cipta Tag",
+  "editTag": "Edit Tag",
+  "tagName": "Nama Tag",
+  "enterTagName": "Masukkan nama tag",
+  "tagNameRequired": "Nama tag diperlukan",
+  "tagNameTooLong": "Nama tag mestilah 50 aksara atau kurang",
+  "color": "Warna",
+  "tagPreview": "Pratonton Tag",
+  "update": "Kemas kini",
+  "tagCreated": "Tag \"{name}\" dicipta",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "Tag \"{name}\" dikemas kini",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "Tag \"{name}\" dipadam",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "Gagal mencipta tag: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "Gagal mengemas kini tag: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "Gagal memadam tag: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "Padam Tag",
+  "confirmDeleteTag": "Adakah anda pasti mahu memadam \"{name}\"?",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "Tag ini digunakan oleh {count, plural, =1{1 kenalan} other{{count} kenalan}}. Ia akan dibuang daripada semua kenalan.",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "Belum ada tag",
+  "noTagsFound": "Tiada tag ditemui",
+  "createFirstTag": "Cipta tag pertama anda untuk menyusun kenalan",
+  "tryDifferentSearch": "Cuba istilah carian lain",
+  "tagContactCount": "{count, plural, =0{0 kenalan} =1{1 kenalan} other{{count} kenalan}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "Cari atau cipta tag",
+  "selectedTags": "Tag Dipilih",
+  "availableTags": "Tag Tersedia",
+  "createTagNamed": "Cipta \"{name}\"",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "Peribadi",
+  "categoryWork": "Kerja",
+  "categoryFamily": "Keluarga",
+  "categoryFriends": "Rakan",
+  "categoryBusiness": "Perniagaan",
+  "xlsxExportStylePremium": "Gaya Eksport XLSX (Premium)",
+  "xlsxStyleStandardLight": "Cerah Standard",
+  "xlsxStyleDarkMode": "Mod Gelap",
+  "xlsxStyleCorporateBlue": "Biru Korporat",
+  "xlsxStyleEmeraldGreen": "Hijau Zamrud",
+  "xlsxStyleMidnightPurple": "Ungu Tengah Malam",
+  "xlsxStyleOceanTeal": "Teal Lautan",
+  "xlsxStyleRoseGold": "Emas Ros",
+  "exportContactsDialog": "NetBase akan menyimpan fail Excel (.xlsx) ke:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nFail ini mengandungi helaian Contacts dan Tags.",
+  "importContactsDialog": "Import fail Excel (.xlsx) terkini daripada folder NetBase setempat.\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nAnda juga boleh memilih fail XLSX tertentu secara manual.",
+  "exportingContacts": "Mengeksport kenalan...",
+  "importingContacts": "Mengimport kenalan...",
+  "contactsExportedTo": "Kenalan dieksport ke {path}",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "Eksport gagal: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "Import gagal: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "Keputusan Import",
+  "totalContactsProcessed": "Jumlah kenalan diproses: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "Berjaya diimport: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "Ralat: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "Butiran ralat:",
+  "andMoreErrors": "... dan {count} ralat lagi",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "Import selesai: {success}/{total} kenalan diimport",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

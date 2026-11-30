@@ -1,0 +1,330 @@
+{
+  "@@locale": "uk",
+  "appTitle": "NetBase",
+  "home": "Головна",
+  "addContact": "Додати контакт",
+  "editContact": "Редагувати контакт",
+  "tags": "Теги",
+  "settings": "Налаштування",
+  "appearance": "Вигляд",
+  "language": "Мова",
+  "systemDefault": "Мова системи",
+  "followsDeviceLanguage": "Використовує мову пристрою",
+  "darkMode": "Темний режим",
+  "enabled": "Увімкнено",
+  "disabled": "Вимкнено",
+  "xlsxExportStyle": "Стиль експорту XLSX",
+  "premiumAppearance": "Преміальний вигляд",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Підключити Google Drive",
+  "createBackupAndEnableAutoBackup": "Створити файл резервної копії та ввімкнути автокопіювання",
+  "googleDriveError": "Помилка Google Drive",
+  "googleDriveConnected": "Google Drive підключено",
+  "connectedAccount": "Підключений акаунт",
+  "autoBackup": "Автоматичне резервне копіювання",
+  "backupNow": "Створити копію зараз",
+  "saveCurrentXlsxToGoogleDrive": "Зберегти поточний XLSX у Google Drive",
+  "restoreFromGoogleDrive": "Відновити з Google Drive",
+  "importNewestXlsxFromGoogleDrive": "Імпортувати найновіший XLSX з Google Drive",
+  "disconnectGoogleDrive": "Відключити Google Drive",
+  "turnsOffAutoBackup": "Вимикає автоматичне резервне копіювання на цьому пристрої",
+  "lastDriveWarning": "Останнє попередження Drive",
+  "dataManagement": "Керування даними",
+  "exportContacts": "Експорт контактів",
+  "importContacts": "Імпорт контактів",
+  "saveXlsxToLocalNetBaseFolder": "Зберегти XLSX у локальну папку NetBase",
+  "importLatestXlsxFromNetBaseFolder": "Імпортувати найновіший XLSX з папки NetBase",
+  "statistics": "Статистика",
+  "totalContacts": "Усього контактів",
+  "favoriteContacts": "Обрані контакти",
+  "totalTags": "Усього тегів",
+  "about": "Про застосунок",
+  "appVersion": "Версія застосунку",
+  "privacyPolicy": "Політика конфіденційності",
+  "helpAndSupport": "Допомога та підтримка",
+  "privacyPolicyBody": "Політика конфіденційності NetBase\n\n1. Збір даних\nNetBase зберігає вашу контактну інформацію локально на вашому пристрої. Ми не збираємо та не передаємо ваші персональні дані на зовнішні сервери.\n\n2. Зберігання даних\nУсі дані контактів зберігаються локально в базі даних SQLite. Необов’язкове резервне копіювання в Google Drive потребує вашої явної згоди.\n\n3. Дозволи\nЗастосунок може запитувати дозволи на доступ до контактів, сховища та камери для повної функціональності.\n\n4. Сторонні сервіси\nІнтеграція з Google Drive є необов’язковою та регулюється політикою конфіденційності Google.",
+  "helpAndSupportBody": "Допомога NetBase\n\nПочаток роботи:\n• Натисніть кнопку +, щоб додати перший контакт\n• Використовуйте теги, щоб упорядковувати контакти за інтересами або групами\n• Проведіть контакт ліворуч, щоб додати його до обраного\n• Проведіть контакт праворуч, щоб видалити його\n\nМожливості:\n• Пошук контактів за іменем, email або телефоном\n• Фільтрація за категоріями та тегами\n• Підтримка темної та світлої теми\n• Локальне зберігання даних для приватності\n\nПотрібна додаткова допомога?\nЗв’яжіться з нами: pat.zdziabek@gmail.com",
+  "cancel": "Скасувати",
+  "ok": "OK",
+  "delete": "Видалити",
+  "close": "Закрити",
+  "edit": "Редагувати",
+  "share": "Поділитися",
+  "save": "Зберегти",
+  "retry": "Повторити",
+  "undo": "Скасувати дію",
+  "favorite": "Обране",
+  "unfavorite": "Прибрати з обраного",
+  "chooseFile": "Вибрати файл",
+  "importLatest": "Імпортувати найновіший",
+  "export": "Експорт",
+  "import": "Імпорт",
+  "contactsCount": "{count, plural, =0{0 контактів} =1{1 контакт} few{{count} контакти} many{{count} контактів} other{{count} контакту}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "Пошук контактів...",
+  "clearSearch": "Очистити пошук",
+  "showAllContacts": "Показати всі контакти",
+  "showFavoritesOnly": "Показати лише обрані",
+  "errorLoadingContacts": "Помилка завантаження контактів",
+  "noContactsFound": "Контакти не знайдено",
+  "noContactsYet": "Контактів ще немає",
+  "tryAdjustingFilters": "Спробуйте змінити фільтри",
+  "addFirstContactToStart": "Додайте перший контакт, щоб почати",
+  "contactDeleted": "{name} видалено",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{{name} оновлено} false{{name} успішно додано} other{{name} збережено}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{Не вдалося оновити контакт: {error}} false{Не вдалося додати контакт: {error}} other{Не вдалося зберегти контакт: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "Основна інформація",
+  "contactInformation": "Контактна інформація",
+  "socialMedia": "Соціальні мережі",
+  "noSocialLinksAdded": "Посилання на соцмережі не додано",
+  "addSocialLink": "Додати посилання на соцмережу",
+  "editSocialLink": "Редагувати посилання на соцмережу",
+  "platform": "Платформа",
+  "customPlatformName": "Власна назва платформи",
+  "profileUrl": "URL профілю",
+  "urlCannotBeEmpty": "URL не може бути порожнім",
+  "other": "Інше",
+  "workInformation": "Робоча інформація",
+  "organization": "Організація",
+  "additionalInformation": "Додаткова інформація",
+  "addToFavorites": "Додати до обраного",
+  "removeFromFavorites": "Прибрати з обраного",
+  "addedToFavorites": "Додано до обраного",
+  "removedFromFavorites": "Прибрано з обраного",
+  "copiedToClipboard": "Скопійовано в буфер обміну",
+  "contactCopiedToClipboard": "Контакт скопійовано в буфер обміну",
+  "firstName": "Ім’я",
+  "lastName": "Прізвище",
+  "phone": "Телефон",
+  "email": "Email",
+  "address": "Адреса",
+  "website": "Вебсайт",
+  "company": "Компанія",
+  "jobTitle": "Посада",
+  "category": "Категорія",
+  "categories": "Категорії",
+  "notes": "Нотатки",
+  "saveContact": "Зберегти контакт",
+  "saveChanges": "Зберегти зміни",
+  "savingContact": "Збереження контакту...",
+  "savingChanges": "Збереження змін...",
+  "firstNameRequired": "Ім’я обов’язкове",
+  "invalidEmail": "Введіть коректний email",
+  "invalidWebsite": "Введіть коректний вебсайт",
+  "contactUpdated": "Контакт оновлено",
+  "contactSaved": "Контакт збережено",
+  "failedToSaveContact": "Не вдалося зберегти контакт",
+  "deleteContact": "Видалити контакт",
+  "confirmDeleteContact": "Ви впевнені, що хочете видалити {name}?",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "Пошук тегів...",
+  "createTag": "Створити тег",
+  "editTag": "Редагувати тег",
+  "tagName": "Назва тега",
+  "enterTagName": "Введіть назву тега",
+  "tagNameRequired": "Назва тега обов’язкова",
+  "tagNameTooLong": "Назва тега має містити не більше 50 символів",
+  "color": "Колір",
+  "tagPreview": "Попередній перегляд тега",
+  "update": "Оновити",
+  "tagCreated": "Тег \"{name}\" створено",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "Тег \"{name}\" оновлено",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "Тег \"{name}\" видалено",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "Не вдалося створити тег: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "Не вдалося оновити тег: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "Не вдалося видалити тег: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "Видалити тег",
+  "confirmDeleteTag": "Ви впевнені, що хочете видалити \"{name}\"?",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "Цей тег використовується в {count, plural, =1{1 контакті} few{{count} контактах} many{{count} контактах} other{{count} контакту}}. Його буде прибрано з усіх контактів.",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "Тегів ще немає",
+  "noTagsFound": "Теги не знайдено",
+  "createFirstTag": "Створіть перший тег, щоб упорядкувати контакти",
+  "tryDifferentSearch": "Спробуйте інший пошуковий запит",
+  "tagContactCount": "{count, plural, =0{0 контактів} =1{1 контакт} few{{count} контакти} many{{count} контактів} other{{count} контакту}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "Знайти або створити теги",
+  "selectedTags": "Вибрані теги",
+  "availableTags": "Доступні теги",
+  "createTagNamed": "Створити \"{name}\"",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "Особисте",
+  "categoryWork": "Робота",
+  "categoryFamily": "Сім’я",
+  "categoryFriends": "Друзі",
+  "categoryBusiness": "Бізнес",
+  "xlsxExportStylePremium": "Стиль експорту XLSX (Premium)",
+  "xlsxStyleStandardLight": "Стандартний світлий",
+  "xlsxStyleDarkMode": "Темний режим",
+  "xlsxStyleCorporateBlue": "Корпоративний синій",
+  "xlsxStyleEmeraldGreen": "Смарагдовий зелений",
+  "xlsxStyleMidnightPurple": "Опівнічний фіолетовий",
+  "xlsxStyleOceanTeal": "Океанський тіал",
+  "xlsxStyleRoseGold": "Рожеве золото",
+  "exportContactsDialog": "NetBase збереже файл Excel (.xlsx) у:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nФайл містить аркуші Contacts і Tags.",
+  "importContactsDialog": "Імпортуйте найновіший файл Excel (.xlsx) з локальної папки NetBase.\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nВи також можете вручну вибрати конкретний XLSX-файл.",
+  "exportingContacts": "Експорт контактів...",
+  "importingContacts": "Імпорт контактів...",
+  "contactsExportedTo": "Контакти експортовано до {path}",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "Помилка експорту: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "Помилка імпорту: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "Результати імпорту",
+  "totalContactsProcessed": "Усього оброблено контактів: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "Успішно імпортовано: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "Помилки: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "Деталі помилки:",
+  "andMoreErrors": "... і ще {count} помилок",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "Імпорт завершено: імпортовано {success}/{total} контактів",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

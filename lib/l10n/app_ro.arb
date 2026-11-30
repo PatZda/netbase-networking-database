@@ -1,0 +1,330 @@
+{
+  "@@locale": "ro",
+  "appTitle": "NetBase",
+  "home": "Acasă",
+  "addContact": "Adaugă contact",
+  "editContact": "Editează contactul",
+  "tags": "Etichete",
+  "settings": "Setări",
+  "appearance": "Aspect",
+  "language": "Limbă",
+  "systemDefault": "Implicit de sistem",
+  "followsDeviceLanguage": "Folosește limba dispozitivului",
+  "darkMode": "Mod întunecat",
+  "enabled": "Activat",
+  "disabled": "Dezactivat",
+  "xlsxExportStyle": "Stil export XLSX",
+  "premiumAppearance": "Aspect premium",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Conectează Google Drive",
+  "createBackupAndEnableAutoBackup": "Creează fișier de backup și activează Backup automat",
+  "googleDriveError": "Eroare Google Drive",
+  "googleDriveConnected": "Google Drive conectat",
+  "connectedAccount": "Cont conectat",
+  "autoBackup": "Backup automat",
+  "backupNow": "Fă backup acum",
+  "saveCurrentXlsxToGoogleDrive": "Salvează XLSX-ul curent în Google Drive",
+  "restoreFromGoogleDrive": "Restaurează din Google Drive",
+  "importNewestXlsxFromGoogleDrive": "Importă cel mai nou XLSX din Google Drive",
+  "disconnectGoogleDrive": "Deconectează Google Drive",
+  "turnsOffAutoBackup": "Oprește Backup automat pe acest dispozitiv",
+  "lastDriveWarning": "Ultimul avertisment Drive",
+  "dataManagement": "Gestionarea datelor",
+  "exportContacts": "Exportă contacte",
+  "importContacts": "Importă contacte",
+  "saveXlsxToLocalNetBaseFolder": "Salvează XLSX în folderul local NetBase",
+  "importLatestXlsxFromNetBaseFolder": "Importă cel mai nou XLSX din folderul NetBase",
+  "statistics": "Statistici",
+  "totalContacts": "Total contacte",
+  "favoriteContacts": "Contacte favorite",
+  "totalTags": "Total etichete",
+  "about": "Despre",
+  "appVersion": "Versiunea aplicației",
+  "privacyPolicy": "Politica de confidențialitate",
+  "helpAndSupport": "Ajutor și suport",
+  "privacyPolicyBody": "Politica de confidențialitate NetBase\n\n1. Colectarea datelor\nNetBase stochează informațiile tale de contact local, pe dispozitivul tău. Nu colectăm și nu transmitem datele tale personale către servere externe.\n\n2. Stocarea datelor\nToate datele de contact sunt stocate local folosind o bază de date SQLite. Backupul opțional în Google Drive necesită consimțământul tău explicit.\n\n3. Permisiuni\nAplicația poate solicita permisiuni pentru contacte, stocare și cameră pentru a oferi funcționalitatea completă.\n\n4. Servicii terțe\nIntegrarea cu Google Drive este opțională și respectă politica de confidențialitate Google.",
+  "helpAndSupportBody": "Ajutor NetBase\n\nPrimii pași:\n• Atinge butonul + pentru a adăuga primul contact\n• Folosește etichete pentru a organiza contactele după interese sau grupuri\n• Glisează un contact spre stânga pentru a-l marca drept favorit\n• Glisează un contact spre dreapta pentru a-l șterge\n\nFuncții:\n• Caută contacte după nume, e-mail sau telefon\n• Filtrează după categorii și etichete\n• Suport pentru temă întunecată/luminoasă\n• Stocare locală a datelor pentru confidențialitate\n\nAi nevoie de mai mult ajutor?\nContactează-ne la pat.zdziabek@gmail.com",
+  "cancel": "Anulează",
+  "ok": "OK",
+  "delete": "Șterge",
+  "close": "Închide",
+  "edit": "Editează",
+  "share": "Distribuie",
+  "save": "Salvează",
+  "retry": "Reîncearcă",
+  "undo": "Anulează",
+  "favorite": "Favorit",
+  "unfavorite": "Elimină din favorite",
+  "chooseFile": "Alege fișier",
+  "importLatest": "Importă cel mai nou",
+  "export": "Exportă",
+  "import": "Importă",
+  "contactsCount": "{count, plural, =0{0 contacte} =1{1 contact} few{{count} contacte} other{{count} de contacte}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "Caută contacte...",
+  "clearSearch": "Șterge căutarea",
+  "showAllContacts": "Afișează toate contactele",
+  "showFavoritesOnly": "Afișează doar favoritele",
+  "errorLoadingContacts": "Eroare la încărcarea contactelor",
+  "noContactsFound": "Nu s-au găsit contacte",
+  "noContactsYet": "Nu există contacte încă",
+  "tryAdjustingFilters": "Încearcă să ajustezi filtrele",
+  "addFirstContactToStart": "Adaugă primul contact pentru a începe",
+  "contactDeleted": "{name} a fost șters",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{{name} actualizat} false{{name} adăugat cu succes} other{{name} salvat}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{Nu s-a putut actualiza contactul: {error}} false{Nu s-a putut adăuga contactul: {error}} other{Nu s-a putut salva contactul: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "Informații de bază",
+  "contactInformation": "Informații de contact",
+  "socialMedia": "Rețele sociale",
+  "noSocialLinksAdded": "Nu au fost adăugate linkuri sociale",
+  "addSocialLink": "Adaugă link social",
+  "editSocialLink": "Editează link social",
+  "platform": "Platformă",
+  "customPlatformName": "Nume personalizat al platformei",
+  "profileUrl": "URL profil",
+  "urlCannotBeEmpty": "URL-ul nu poate fi gol",
+  "other": "Altele",
+  "workInformation": "Informații profesionale",
+  "organization": "Organizație",
+  "additionalInformation": "Informații suplimentare",
+  "addToFavorites": "Adaugă la favorite",
+  "removeFromFavorites": "Elimină din favorite",
+  "addedToFavorites": "Adăugat la favorite",
+  "removedFromFavorites": "Eliminat din favorite",
+  "copiedToClipboard": "Copiat în clipboard",
+  "contactCopiedToClipboard": "Contact copiat în clipboard",
+  "firstName": "Prenume",
+  "lastName": "Nume",
+  "phone": "Telefon",
+  "email": "E-mail",
+  "address": "Adresă",
+  "website": "Site web",
+  "company": "Companie",
+  "jobTitle": "Funcție",
+  "category": "Categorie",
+  "categories": "Categorii",
+  "notes": "Notițe",
+  "saveContact": "Salvează contactul",
+  "saveChanges": "Salvează modificările",
+  "savingContact": "Se salvează contactul...",
+  "savingChanges": "Se salvează modificările...",
+  "firstNameRequired": "Prenumele este obligatoriu",
+  "invalidEmail": "Introdu un e-mail valid",
+  "invalidWebsite": "Introdu un site web valid",
+  "contactUpdated": "Contact actualizat",
+  "contactSaved": "Contact salvat",
+  "failedToSaveContact": "Nu s-a putut salva contactul",
+  "deleteContact": "Șterge contactul",
+  "confirmDeleteContact": "Sigur vrei să ștergi {name}?",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "Caută etichete...",
+  "createTag": "Creează etichetă",
+  "editTag": "Editează eticheta",
+  "tagName": "Numele etichetei",
+  "enterTagName": "Introdu numele etichetei",
+  "tagNameRequired": "Numele etichetei este obligatoriu",
+  "tagNameTooLong": "Numele etichetei trebuie să aibă cel mult 50 de caractere",
+  "color": "Culoare",
+  "tagPreview": "Previzualizare etichetă",
+  "update": "Actualizează",
+  "tagCreated": "Eticheta \"{name}\" a fost creată",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "Eticheta \"{name}\" a fost actualizată",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "Eticheta \"{name}\" a fost ștearsă",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "Nu s-a putut crea eticheta: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "Nu s-a putut actualiza eticheta: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "Nu s-a putut șterge eticheta: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "Șterge eticheta",
+  "confirmDeleteTag": "Sigur vrei să ștergi \"{name}\"?",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "Această etichetă este folosită de {count, plural, =1{1 contact} few{{count} contacte} other{{count} de contacte}}. Va fi eliminată din toate contactele.",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "Nu există etichete încă",
+  "noTagsFound": "Nu s-au găsit etichete",
+  "createFirstTag": "Creează prima etichetă pentru a organiza contactele",
+  "tryDifferentSearch": "Încearcă un alt termen de căutare",
+  "tagContactCount": "{count, plural, =0{0 contacte} =1{1 contact} few{{count} contacte} other{{count} de contacte}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "Caută sau creează etichete",
+  "selectedTags": "Etichete selectate",
+  "availableTags": "Etichete disponibile",
+  "createTagNamed": "Creează \"{name}\"",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "Personal",
+  "categoryWork": "Serviciu",
+  "categoryFamily": "Familie",
+  "categoryFriends": "Prieteni",
+  "categoryBusiness": "Afaceri",
+  "xlsxExportStylePremium": "Stil export XLSX (Premium)",
+  "xlsxStyleStandardLight": "Luminos standard",
+  "xlsxStyleDarkMode": "Mod întunecat",
+  "xlsxStyleCorporateBlue": "Albastru corporate",
+  "xlsxStyleEmeraldGreen": "Verde smarald",
+  "xlsxStyleMidnightPurple": "Mov miez de noapte",
+  "xlsxStyleOceanTeal": "Turcoaz oceanic",
+  "xlsxStyleRoseGold": "Aur roz",
+  "exportContactsDialog": "NetBase va salva un fișier Excel (.xlsx) în:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nFișierul conține foile Contacts și Tags.",
+  "importContactsDialog": "Importă cel mai nou fișier Excel (.xlsx) din folderul local NetBase.\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nPoți alege manual și un anumit fișier XLSX.",
+  "exportingContacts": "Se exportă contactele...",
+  "importingContacts": "Se importă contactele...",
+  "contactsExportedTo": "Contactele au fost exportate în {path}",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "Export eșuat: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "Import eșuat: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "Rezultatele importului",
+  "totalContactsProcessed": "Total contacte procesate: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "Importate cu succes: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "Erori: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "Detalii eroare:",
+  "andMoreErrors": "... și încă {count} erori",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "Import finalizat: {success}/{total} contacte importate",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

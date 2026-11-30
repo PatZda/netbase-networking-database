@@ -1,0 +1,330 @@
+{
+  "@@locale": "tr",
+  "appTitle": "NetBase",
+  "home": "Ana sayfa",
+  "addContact": "Kişi ekle",
+  "editContact": "Kişiyi düzenle",
+  "tags": "Etiketler",
+  "settings": "Ayarlar",
+  "appearance": "Görünüm",
+  "language": "Dil",
+  "systemDefault": "Sistem varsayılanı",
+  "followsDeviceLanguage": "Cihaz dilini kullanır",
+  "darkMode": "Koyu mod",
+  "enabled": "Açık",
+  "disabled": "Kapalı",
+  "xlsxExportStyle": "XLSX dışa aktarma stili",
+  "premiumAppearance": "Premium görünüm",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Google Drive’a bağlan",
+  "createBackupAndEnableAutoBackup": "Yedek dosyası oluştur ve Otomatik Yedeklemeyi aç",
+  "googleDriveError": "Google Drive hatası",
+  "googleDriveConnected": "Google Drive bağlı",
+  "connectedAccount": "Bağlı hesap",
+  "autoBackup": "Otomatik Yedekleme",
+  "backupNow": "Şimdi yedekle",
+  "saveCurrentXlsxToGoogleDrive": "Geçerli XLSX dosyasını Google Drive’a kaydet",
+  "restoreFromGoogleDrive": "Google Drive’dan geri yükle",
+  "importNewestXlsxFromGoogleDrive": "Google Drive’dan en yeni XLSX dosyasını içe aktar",
+  "disconnectGoogleDrive": "Google Drive bağlantısını kes",
+  "turnsOffAutoBackup": "Bu cihazda Otomatik Yedeklemeyi kapatır",
+  "lastDriveWarning": "Son Drive uyarısı",
+  "dataManagement": "Veri Yönetimi",
+  "exportContacts": "Kişileri dışa aktar",
+  "importContacts": "Kişileri içe aktar",
+  "saveXlsxToLocalNetBaseFolder": "XLSX dosyasını yerel NetBase klasörüne kaydet",
+  "importLatestXlsxFromNetBaseFolder": "NetBase klasöründen en yeni XLSX dosyasını içe aktar",
+  "statistics": "İstatistikler",
+  "totalContacts": "Toplam kişi",
+  "favoriteContacts": "Favori kişiler",
+  "totalTags": "Toplam etiket",
+  "about": "Hakkında",
+  "appVersion": "Uygulama sürümü",
+  "privacyPolicy": "Gizlilik Politikası",
+  "helpAndSupport": "Yardım ve Destek",
+  "privacyPolicyBody": "NetBase Gizlilik Politikası\n\n1. Veri Toplama\nNetBase, kişi bilgilerinizi cihazınızda yerel olarak saklar. Kişisel verilerinizi toplamaz veya harici sunuculara iletmeyiz.\n\n2. Veri Saklama\nTüm kişi verileri SQLite veritabanı kullanılarak yerel olarak saklanır. İsteğe bağlı Google Drive yedeklemesi açık onayınızı gerektirir.\n\n3. İzinler\nUygulama, tam işlevsellik sağlamak için kişiler, depolama ve kamera izinleri isteyebilir.\n\n4. Üçüncü Taraf Hizmetleri\nGoogle Drive entegrasyonu isteğe bağlıdır ve Google’ın gizlilik politikasına tabidir.",
+  "helpAndSupportBody": "NetBase Yardım\n\nBaşlarken:\n• İlk kişinizi eklemek için + düğmesine dokunun\n• Kişileri ilgi alanlarına veya gruplara göre düzenlemek için etiketleri kullanın\n• Bir kişiyi favori yapmak için sola kaydırın\n• Bir kişiyi silmek için sağa kaydırın\n\nÖzellikler:\n• Kişileri ad, e-posta veya telefona göre arayın\n• Kategori ve etiketlere göre filtreleyin\n• Koyu/açık tema desteği\n• Gizlilik için yerel veri saklama\n\nDaha fazla yardıma mı ihtiyacınız var?\npat.zdziabek@gmail.com adresinden bize ulaşın",
+  "cancel": "İptal",
+  "ok": "Tamam",
+  "delete": "Sil",
+  "close": "Kapat",
+  "edit": "Düzenle",
+  "share": "Paylaş",
+  "save": "Kaydet",
+  "retry": "Tekrar dene",
+  "undo": "Geri al",
+  "favorite": "Favori",
+  "unfavorite": "Favorilerden çıkar",
+  "chooseFile": "Dosya seç",
+  "importLatest": "En yeniyi içe aktar",
+  "export": "Dışa aktar",
+  "import": "İçe aktar",
+  "contactsCount": "{count, plural, =0{0 kişi} =1{1 kişi} other{{count} kişi}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "Kişilerde ara...",
+  "clearSearch": "Aramayı temizle",
+  "showAllContacts": "Tüm kişileri göster",
+  "showFavoritesOnly": "Yalnızca favorileri göster",
+  "errorLoadingContacts": "Kişiler yüklenirken hata oluştu",
+  "noContactsFound": "Kişi bulunamadı",
+  "noContactsYet": "Henüz kişi yok",
+  "tryAdjustingFilters": "Filtreleri değiştirmeyi deneyin",
+  "addFirstContactToStart": "Başlamak için ilk kişinizi ekleyin",
+  "contactDeleted": "{name} silindi",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{{name} güncellendi} false{{name} başarıyla eklendi} other{{name} kaydedildi}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{Kişi güncellenemedi: {error}} false{Kişi eklenemedi: {error}} other{Kişi kaydedilemedi: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "Temel bilgiler",
+  "contactInformation": "İletişim bilgileri",
+  "socialMedia": "Sosyal medya",
+  "noSocialLinksAdded": "Sosyal bağlantı eklenmedi",
+  "addSocialLink": "Sosyal bağlantı ekle",
+  "editSocialLink": "Sosyal bağlantıyı düzenle",
+  "platform": "Platform",
+  "customPlatformName": "Özel platform adı",
+  "profileUrl": "Profil URL’si",
+  "urlCannotBeEmpty": "URL boş olamaz",
+  "other": "Diğer",
+  "workInformation": "İş bilgileri",
+  "organization": "Kuruluş",
+  "additionalInformation": "Ek bilgiler",
+  "addToFavorites": "Favorilere ekle",
+  "removeFromFavorites": "Favorilerden çıkar",
+  "addedToFavorites": "Favorilere eklendi",
+  "removedFromFavorites": "Favorilerden çıkarıldı",
+  "copiedToClipboard": "Panoya kopyalandı",
+  "contactCopiedToClipboard": "Kişi panoya kopyalandı",
+  "firstName": "Ad",
+  "lastName": "Soyad",
+  "phone": "Telefon",
+  "email": "E-posta",
+  "address": "Adres",
+  "website": "Web sitesi",
+  "company": "Şirket",
+  "jobTitle": "Unvan",
+  "category": "Kategori",
+  "categories": "Kategoriler",
+  "notes": "Notlar",
+  "saveContact": "Kişiyi kaydet",
+  "saveChanges": "Değişiklikleri kaydet",
+  "savingContact": "Kişi kaydediliyor...",
+  "savingChanges": "Değişiklikler kaydediliyor...",
+  "firstNameRequired": "Ad zorunludur",
+  "invalidEmail": "Geçerli bir e-posta girin",
+  "invalidWebsite": "Geçerli bir web sitesi girin",
+  "contactUpdated": "Kişi güncellendi",
+  "contactSaved": "Kişi kaydedildi",
+  "failedToSaveContact": "Kişi kaydedilemedi",
+  "deleteContact": "Kişiyi sil",
+  "confirmDeleteContact": "{name} adlı kişiyi silmek istediğinizden emin misiniz?",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "Etiketlerde ara...",
+  "createTag": "Etiket oluştur",
+  "editTag": "Etiketi düzenle",
+  "tagName": "Etiket adı",
+  "enterTagName": "Etiket adını girin",
+  "tagNameRequired": "Etiket adı zorunludur",
+  "tagNameTooLong": "Etiket adı en fazla 50 karakter olabilir",
+  "color": "Renk",
+  "tagPreview": "Etiket önizlemesi",
+  "update": "Güncelle",
+  "tagCreated": "\"{name}\" etiketi oluşturuldu",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "\"{name}\" etiketi güncellendi",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "\"{name}\" etiketi silindi",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "Etiket oluşturulamadı: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "Etiket güncellenemedi: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "Etiket silinemedi: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "Etiketi sil",
+  "confirmDeleteTag": "\"{name}\" etiketini silmek istediğinizden emin misiniz?",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "Bu etiket {count, plural, =1{1 kişi} other{{count} kişi}} tarafından kullanılıyor. Tüm kişilerden kaldırılacak.",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "Henüz etiket yok",
+  "noTagsFound": "Etiket bulunamadı",
+  "createFirstTag": "Kişileri düzenlemek için ilk etiketinizi oluşturun",
+  "tryDifferentSearch": "Farklı bir arama terimi deneyin",
+  "tagContactCount": "{count, plural, =0{0 kişi} =1{1 kişi} other{{count} kişi}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "Etiket ara veya oluştur",
+  "selectedTags": "Seçili etiketler",
+  "availableTags": "Kullanılabilir etiketler",
+  "createTagNamed": "\"{name}\" oluştur",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "Kişisel",
+  "categoryWork": "İş",
+  "categoryFamily": "Aile",
+  "categoryFriends": "Arkadaşlar",
+  "categoryBusiness": "İş dünyası",
+  "xlsxExportStylePremium": "XLSX dışa aktarma stili (Premium)",
+  "xlsxStyleStandardLight": "Standart açık",
+  "xlsxStyleDarkMode": "Koyu mod",
+  "xlsxStyleCorporateBlue": "Kurumsal mavi",
+  "xlsxStyleEmeraldGreen": "Zümrüt yeşili",
+  "xlsxStyleMidnightPurple": "Gece moru",
+  "xlsxStyleOceanTeal": "Okyanus teal",
+  "xlsxStyleRoseGold": "Gül altını",
+  "exportContactsDialog": "NetBase, Excel (.xlsx) dosyasını şuraya kaydeder:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nDosya Contacts ve Tags sayfalarını içerir.",
+  "importContactsDialog": "Yerel NetBase klasöründen en yeni Excel (.xlsx) dosyasını içe aktarın.\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nBelirli bir XLSX dosyasını manuel olarak da seçebilirsiniz.",
+  "exportingContacts": "Kişiler dışa aktarılıyor...",
+  "importingContacts": "Kişiler içe aktarılıyor...",
+  "contactsExportedTo": "Kişiler {path} konumuna dışa aktarıldı",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "Dışa aktarma başarısız: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "İçe aktarma başarısız: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "İçe aktarma sonuçları",
+  "totalContactsProcessed": "İşlenen toplam kişi: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "Başarıyla içe aktarılan: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "Hatalar: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "Hata ayrıntıları:",
+  "andMoreErrors": "... ve {count} hata daha",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "İçe aktarma tamamlandı: {success}/{total} kişi içe aktarıldı",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

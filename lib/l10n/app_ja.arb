@@ -1,0 +1,330 @@
+{
+  "@@locale": "ja",
+  "appTitle": "NetBase",
+  "home": "ホーム",
+  "addContact": "連絡先を追加",
+  "editContact": "連絡先を編集",
+  "tags": "タグ",
+  "settings": "設定",
+  "appearance": "表示",
+  "language": "言語",
+  "systemDefault": "システム設定",
+  "followsDeviceLanguage": "端末の言語を使用",
+  "darkMode": "ダークモード",
+  "enabled": "有効",
+  "disabled": "無効",
+  "xlsxExportStyle": "XLSXエクスポートのスタイル",
+  "premiumAppearance": "プレミアム表示",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Google Driveに接続",
+  "createBackupAndEnableAutoBackup": "バックアップファイルを作成し、自動バックアップを有効にする",
+  "googleDriveError": "Google Driveエラー",
+  "googleDriveConnected": "Google Driveに接続済み",
+  "connectedAccount": "接続中のアカウント",
+  "autoBackup": "自動バックアップ",
+  "backupNow": "今すぐバックアップ",
+  "saveCurrentXlsxToGoogleDrive": "現在のXLSXをGoogle Driveに保存",
+  "restoreFromGoogleDrive": "Google Driveから復元",
+  "importNewestXlsxFromGoogleDrive": "Google Driveから最新のXLSXをインポート",
+  "disconnectGoogleDrive": "Google Driveを切断",
+  "turnsOffAutoBackup": "この端末の自動バックアップをオフにします",
+  "lastDriveWarning": "最後のDrive警告",
+  "dataManagement": "データ管理",
+  "exportContacts": "連絡先をエクスポート",
+  "importContacts": "連絡先をインポート",
+  "saveXlsxToLocalNetBaseFolder": "XLSXを端末内のNetBaseフォルダに保存",
+  "importLatestXlsxFromNetBaseFolder": "NetBaseフォルダから最新のXLSXをインポート",
+  "statistics": "統計",
+  "totalContacts": "連絡先の合計",
+  "favoriteContacts": "お気に入りの連絡先",
+  "totalTags": "タグの合計",
+  "about": "アプリについて",
+  "appVersion": "アプリのバージョン",
+  "privacyPolicy": "プライバシーポリシー",
+  "helpAndSupport": "ヘルプとサポート",
+  "privacyPolicyBody": "NetBaseプライバシーポリシー\n\n1. データ収集\nNetBaseは連絡先情報を端末内に保存します。個人データを収集したり、外部サーバーへ送信したりすることはありません。\n\n2. データ保存\nすべての連絡先データはSQLiteデータベースを使って端末内に保存されます。任意のGoogle Driveバックアップには、明示的な同意が必要です。\n\n3. 権限\nアプリはすべての機能を提供するために、連絡先、ストレージ、カメラへの権限を求める場合があります。\n\n4. サードパーティサービス\nGoogle Drive連携は任意であり、Googleのプライバシーポリシーに従います。",
+  "helpAndSupportBody": "NetBaseヘルプ\n\nはじめに:\n• +ボタンをタップして最初の連絡先を追加します\n• タグを使って、興味やグループごとに連絡先を整理できます\n• 連絡先を左にスワイプするとお気に入りに追加できます\n• 右にスワイプすると連絡先を削除できます\n\n機能:\n• 名前、メール、電話番号で連絡先を検索\n• カテゴリやタグで絞り込み\n• ダークテーマとライトテーマに対応\n• プライバシーのための端末内データ保存\n\nさらにサポートが必要ですか？\npat.zdziabek@gmail.com までご連絡ください",
+  "cancel": "キャンセル",
+  "ok": "OK",
+  "delete": "削除",
+  "close": "閉じる",
+  "edit": "編集",
+  "share": "共有",
+  "save": "保存",
+  "retry": "再試行",
+  "undo": "元に戻す",
+  "favorite": "お気に入り",
+  "unfavorite": "お気に入りから削除",
+  "chooseFile": "ファイルを選択",
+  "importLatest": "最新をインポート",
+  "export": "エクスポート",
+  "import": "インポート",
+  "contactsCount": "{count, plural, =0{連絡先0件} =1{連絡先1件} other{連絡先{count}件}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "連絡先を検索...",
+  "clearSearch": "検索をクリア",
+  "showAllContacts": "すべての連絡先を表示",
+  "showFavoritesOnly": "お気に入りのみ表示",
+  "errorLoadingContacts": "連絡先の読み込みエラー",
+  "noContactsFound": "連絡先が見つかりません",
+  "noContactsYet": "連絡先はまだありません",
+  "tryAdjustingFilters": "フィルターを調整してみてください",
+  "addFirstContactToStart": "最初の連絡先を追加して始めましょう",
+  "contactDeleted": "{name}を削除しました",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{{name}を更新しました} false{{name}を追加しました} other{{name}を保存しました}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{連絡先を更新できませんでした: {error}} false{連絡先を追加できませんでした: {error}} other{連絡先を保存できませんでした: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "基本情報",
+  "contactInformation": "連絡先情報",
+  "socialMedia": "SNS",
+  "noSocialLinksAdded": "SNSリンクは追加されていません",
+  "addSocialLink": "SNSリンクを追加",
+  "editSocialLink": "SNSリンクを編集",
+  "platform": "プラットフォーム",
+  "customPlatformName": "カスタムプラットフォーム名",
+  "profileUrl": "プロフィールURL",
+  "urlCannotBeEmpty": "URLは空にできません",
+  "other": "その他",
+  "workInformation": "仕事情報",
+  "organization": "組織",
+  "additionalInformation": "追加情報",
+  "addToFavorites": "お気に入りに追加",
+  "removeFromFavorites": "お気に入りから削除",
+  "addedToFavorites": "お気に入りに追加しました",
+  "removedFromFavorites": "お気に入りから削除しました",
+  "copiedToClipboard": "クリップボードにコピーしました",
+  "contactCopiedToClipboard": "連絡先をクリップボードにコピーしました",
+  "firstName": "名",
+  "lastName": "姓",
+  "phone": "電話",
+  "email": "メール",
+  "address": "住所",
+  "website": "Webサイト",
+  "company": "会社",
+  "jobTitle": "役職",
+  "category": "カテゴリ",
+  "categories": "カテゴリ",
+  "notes": "メモ",
+  "saveContact": "連絡先を保存",
+  "saveChanges": "変更を保存",
+  "savingContact": "連絡先を保存中...",
+  "savingChanges": "変更を保存中...",
+  "firstNameRequired": "名は必須です",
+  "invalidEmail": "有効なメールアドレスを入力してください",
+  "invalidWebsite": "有効なWebサイトを入力してください",
+  "contactUpdated": "連絡先を更新しました",
+  "contactSaved": "連絡先を保存しました",
+  "failedToSaveContact": "連絡先を保存できませんでした",
+  "deleteContact": "連絡先を削除",
+  "confirmDeleteContact": "{name}を削除してもよろしいですか？",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "タグを検索...",
+  "createTag": "タグを作成",
+  "editTag": "タグを編集",
+  "tagName": "タグ名",
+  "enterTagName": "タグ名を入力",
+  "tagNameRequired": "タグ名は必須です",
+  "tagNameTooLong": "タグ名は50文字以内にしてください",
+  "color": "色",
+  "tagPreview": "タグのプレビュー",
+  "update": "更新",
+  "tagCreated": "タグ「{name}」を作成しました",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "タグ「{name}」を更新しました",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "タグ「{name}」を削除しました",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "タグを作成できませんでした: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "タグを更新できませんでした: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "タグを削除できませんでした: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "タグを削除",
+  "confirmDeleteTag": "「{name}」を削除してもよろしいですか？",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "このタグは{count, plural, =1{1件の連絡先} other{{count}件の連絡先}}で使用されています。すべての連絡先から削除されます。",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "タグはまだありません",
+  "noTagsFound": "タグが見つかりません",
+  "createFirstTag": "最初のタグを作成して連絡先を整理しましょう",
+  "tryDifferentSearch": "別の検索語を試してください",
+  "tagContactCount": "{count, plural, =0{連絡先0件} =1{連絡先1件} other{連絡先{count}件}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "タグを検索または作成",
+  "selectedTags": "選択中のタグ",
+  "availableTags": "利用可能なタグ",
+  "createTagNamed": "「{name}」を作成",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "個人",
+  "categoryWork": "仕事",
+  "categoryFamily": "家族",
+  "categoryFriends": "友人",
+  "categoryBusiness": "ビジネス",
+  "xlsxExportStylePremium": "XLSXエクスポートのスタイル（プレミアム）",
+  "xlsxStyleStandardLight": "標準ライト",
+  "xlsxStyleDarkMode": "ダークモード",
+  "xlsxStyleCorporateBlue": "コーポレートブルー",
+  "xlsxStyleEmeraldGreen": "エメラルドグリーン",
+  "xlsxStyleMidnightPurple": "ミッドナイトパープル",
+  "xlsxStyleOceanTeal": "オーシャンティール",
+  "xlsxStyleRoseGold": "ローズゴールド",
+  "exportContactsDialog": "NetBaseはExcel（.xlsx）ファイルを次の場所に保存します:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nファイルにはContactsとTagsのシートが含まれます。",
+  "importContactsDialog": "端末内のNetBaseフォルダから最新のExcel（.xlsx）ファイルをインポートします。\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\n特定のXLSXファイルを手動で選択することもできます。",
+  "exportingContacts": "連絡先をエクスポート中...",
+  "importingContacts": "連絡先をインポート中...",
+  "contactsExportedTo": "連絡先を{path}にエクスポートしました",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "エクスポートに失敗しました: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "インポートに失敗しました: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "インポート結果",
+  "totalContactsProcessed": "処理した連絡先の合計: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "正常にインポート: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "エラー: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "エラー詳細:",
+  "andMoreErrors": "...さらに{count}件のエラー",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "インポート完了: {success}/{total}件の連絡先をインポートしました",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

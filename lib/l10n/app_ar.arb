@@ -1,0 +1,330 @@
+{
+  "@@locale": "ar",
+  "appTitle": "NetBase",
+  "home": "الرئيسية",
+  "addContact": "إضافة جهة اتصال",
+  "editContact": "تعديل جهة الاتصال",
+  "tags": "الوسوم",
+  "settings": "الإعدادات",
+  "appearance": "المظهر",
+  "language": "اللغة",
+  "systemDefault": "افتراضي النظام",
+  "followsDeviceLanguage": "يستخدم لغة الجهاز",
+  "darkMode": "الوضع الداكن",
+  "enabled": "مفعّل",
+  "disabled": "معطّل",
+  "xlsxExportStyle": "نمط تصدير XLSX",
+  "premiumAppearance": "مظهر مميز",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "الاتصال بـ Google Drive",
+  "createBackupAndEnableAutoBackup": "إنشاء ملف نسخة احتياطية وتفعيل النسخ الاحتياطي التلقائي",
+  "googleDriveError": "خطأ في Google Drive",
+  "googleDriveConnected": "تم الاتصال بـ Google Drive",
+  "connectedAccount": "الحساب المتصل",
+  "autoBackup": "النسخ الاحتياطي التلقائي",
+  "backupNow": "نسخ احتياطي الآن",
+  "saveCurrentXlsxToGoogleDrive": "حفظ ملف XLSX الحالي في Google Drive",
+  "restoreFromGoogleDrive": "استعادة من Google Drive",
+  "importNewestXlsxFromGoogleDrive": "استيراد أحدث ملف XLSX من Google Drive",
+  "disconnectGoogleDrive": "قطع الاتصال بـ Google Drive",
+  "turnsOffAutoBackup": "يوقف النسخ الاحتياطي التلقائي على هذا الجهاز",
+  "lastDriveWarning": "آخر تحذير من Drive",
+  "dataManagement": "إدارة البيانات",
+  "exportContacts": "تصدير جهات الاتصال",
+  "importContacts": "استيراد جهات الاتصال",
+  "saveXlsxToLocalNetBaseFolder": "حفظ XLSX في مجلد NetBase المحلي",
+  "importLatestXlsxFromNetBaseFolder": "استيراد أحدث XLSX من مجلد NetBase",
+  "statistics": "الإحصاءات",
+  "totalContacts": "إجمالي جهات الاتصال",
+  "favoriteContacts": "جهات الاتصال المفضلة",
+  "totalTags": "إجمالي الوسوم",
+  "about": "حول التطبيق",
+  "appVersion": "إصدار التطبيق",
+  "privacyPolicy": "سياسة الخصوصية",
+  "helpAndSupport": "المساعدة والدعم",
+  "privacyPolicyBody": "سياسة خصوصية NetBase\n\n1. جمع البيانات\nيحفظ NetBase معلومات جهات الاتصال محليًا على جهازك. نحن لا نجمع بياناتك الشخصية ولا نرسلها إلى خوادم خارجية.\n\n2. تخزين البيانات\nيتم تخزين جميع بيانات جهات الاتصال محليًا باستخدام قاعدة بيانات SQLite. يتطلب النسخ الاحتياطي الاختياري إلى Google Drive موافقتك الصريحة.\n\n3. الأذونات\nقد يطلب التطبيق أذونات لجهات الاتصال والتخزين والكاميرا لتوفير الوظائف الكاملة.\n\n4. خدمات الطرف الثالث\nتكامل Google Drive اختياري ويتبع سياسة خصوصية Google.",
+  "helpAndSupportBody": "مساعدة NetBase\n\nالبدء:\n• اضغط زر + لإضافة أول جهة اتصال\n• استخدم الوسوم لتنظيم جهات الاتصال حسب الاهتمامات أو المجموعات\n• اسحب جهة الاتصال إلى اليسار لوضعها في المفضلة\n• اسحب جهة الاتصال إلى اليمين لحذفها\n\nالميزات:\n• البحث عن جهات الاتصال بالاسم أو البريد الإلكتروني أو الهاتف\n• التصفية حسب الفئات والوسوم\n• دعم الوضع الداكن والفاتح\n• تخزين محلي للبيانات من أجل الخصوصية\n\nهل تحتاج إلى مزيد من المساعدة؟\nتواصل معنا عبر pat.zdziabek@gmail.com",
+  "cancel": "إلغاء",
+  "ok": "موافق",
+  "delete": "حذف",
+  "close": "إغلاق",
+  "edit": "تعديل",
+  "share": "مشاركة",
+  "save": "حفظ",
+  "retry": "إعادة المحاولة",
+  "undo": "تراجع",
+  "favorite": "مفضل",
+  "unfavorite": "إزالة من المفضلة",
+  "chooseFile": "اختيار ملف",
+  "importLatest": "استيراد الأحدث",
+  "export": "تصدير",
+  "import": "استيراد",
+  "contactsCount": "{count, plural, =0{0 جهة اتصال} =1{جهة اتصال واحدة} =2{جهتا اتصال} few{{count} جهات اتصال} many{{count} جهة اتصال} other{{count} جهة اتصال}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "البحث في جهات الاتصال...",
+  "clearSearch": "مسح البحث",
+  "showAllContacts": "عرض كل جهات الاتصال",
+  "showFavoritesOnly": "عرض المفضلة فقط",
+  "errorLoadingContacts": "خطأ في تحميل جهات الاتصال",
+  "noContactsFound": "لم يتم العثور على جهات اتصال",
+  "noContactsYet": "لا توجد جهات اتصال بعد",
+  "tryAdjustingFilters": "جرّب تعديل عوامل التصفية",
+  "addFirstContactToStart": "أضف أول جهة اتصال للبدء",
+  "contactDeleted": "تم حذف {name}",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{تم تحديث {name}} false{تمت إضافة {name} بنجاح} other{تم حفظ {name}}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{تعذر تحديث جهة الاتصال: {error}} false{تعذر إضافة جهة الاتصال: {error}} other{تعذر حفظ جهة الاتصال: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "المعلومات الأساسية",
+  "contactInformation": "معلومات الاتصال",
+  "socialMedia": "وسائل التواصل الاجتماعي",
+  "noSocialLinksAdded": "لم تتم إضافة روابط اجتماعية",
+  "addSocialLink": "إضافة رابط اجتماعي",
+  "editSocialLink": "تعديل الرابط الاجتماعي",
+  "platform": "المنصة",
+  "customPlatformName": "اسم منصة مخصص",
+  "profileUrl": "رابط الملف الشخصي",
+  "urlCannotBeEmpty": "لا يمكن أن يكون الرابط فارغًا",
+  "other": "أخرى",
+  "workInformation": "معلومات العمل",
+  "organization": "المؤسسة",
+  "additionalInformation": "معلومات إضافية",
+  "addToFavorites": "إضافة إلى المفضلة",
+  "removeFromFavorites": "إزالة من المفضلة",
+  "addedToFavorites": "تمت الإضافة إلى المفضلة",
+  "removedFromFavorites": "تمت الإزالة من المفضلة",
+  "copiedToClipboard": "تم النسخ إلى الحافظة",
+  "contactCopiedToClipboard": "تم نسخ جهة الاتصال إلى الحافظة",
+  "firstName": "الاسم الأول",
+  "lastName": "اسم العائلة",
+  "phone": "الهاتف",
+  "email": "البريد الإلكتروني",
+  "address": "العنوان",
+  "website": "الموقع الإلكتروني",
+  "company": "الشركة",
+  "jobTitle": "المسمى الوظيفي",
+  "category": "الفئة",
+  "categories": "الفئات",
+  "notes": "ملاحظات",
+  "saveContact": "حفظ جهة الاتصال",
+  "saveChanges": "حفظ التغييرات",
+  "savingContact": "جارٍ حفظ جهة الاتصال...",
+  "savingChanges": "جارٍ حفظ التغييرات...",
+  "firstNameRequired": "الاسم الأول مطلوب",
+  "invalidEmail": "يرجى إدخال بريد إلكتروني صالح",
+  "invalidWebsite": "يرجى إدخال موقع إلكتروني صالح",
+  "contactUpdated": "تم تحديث جهة الاتصال",
+  "contactSaved": "تم حفظ جهة الاتصال",
+  "failedToSaveContact": "تعذر حفظ جهة الاتصال",
+  "deleteContact": "حذف جهة الاتصال",
+  "confirmDeleteContact": "هل أنت متأكد أنك تريد حذف {name}؟",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "البحث في الوسوم...",
+  "createTag": "إنشاء وسم",
+  "editTag": "تعديل الوسم",
+  "tagName": "اسم الوسم",
+  "enterTagName": "أدخل اسم الوسم",
+  "tagNameRequired": "اسم الوسم مطلوب",
+  "tagNameTooLong": "يجب ألا يتجاوز اسم الوسم 50 حرفًا",
+  "color": "اللون",
+  "tagPreview": "معاينة الوسم",
+  "update": "تحديث",
+  "tagCreated": "تم إنشاء الوسم \"{name}\"",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "تم تحديث الوسم \"{name}\"",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "تم حذف الوسم \"{name}\"",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "تعذر إنشاء الوسم: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "تعذر تحديث الوسم: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "تعذر حذف الوسم: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "حذف الوسم",
+  "confirmDeleteTag": "هل أنت متأكد أنك تريد حذف \"{name}\"؟",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "هذا الوسم مستخدم في {count, plural, =1{جهة اتصال واحدة} =2{جهتي اتصال} few{{count} جهات اتصال} many{{count} جهة اتصال} other{{count} جهة اتصال}}. ستتم إزالته من كل جهات الاتصال.",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "لا توجد وسوم بعد",
+  "noTagsFound": "لم يتم العثور على وسوم",
+  "createFirstTag": "أنشئ أول وسم لتنظيم جهات الاتصال",
+  "tryDifferentSearch": "جرّب عبارة بحث أخرى",
+  "tagContactCount": "{count, plural, =0{0 جهة اتصال} =1{جهة اتصال واحدة} =2{جهتا اتصال} few{{count} جهات اتصال} many{{count} جهة اتصال} other{{count} جهة اتصال}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "البحث عن وسوم أو إنشاؤها",
+  "selectedTags": "الوسوم المحددة",
+  "availableTags": "الوسوم المتاحة",
+  "createTagNamed": "إنشاء \"{name}\"",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "شخصي",
+  "categoryWork": "العمل",
+  "categoryFamily": "العائلة",
+  "categoryFriends": "الأصدقاء",
+  "categoryBusiness": "الأعمال",
+  "xlsxExportStylePremium": "نمط تصدير XLSX (مميز)",
+  "xlsxStyleStandardLight": "فاتح قياسي",
+  "xlsxStyleDarkMode": "الوضع الداكن",
+  "xlsxStyleCorporateBlue": "أزرق مؤسسي",
+  "xlsxStyleEmeraldGreen": "أخضر زمردي",
+  "xlsxStyleMidnightPurple": "بنفسجي منتصف الليل",
+  "xlsxStyleOceanTeal": "أزرق مخضر محيطي",
+  "xlsxStyleRoseGold": "ذهبي وردي",
+  "exportContactsDialog": "سيحفظ NetBase ملف Excel (.xlsx) في:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nيحتوي الملف على ورقتي Contacts و Tags.",
+  "importContactsDialog": "استورد أحدث ملف Excel (.xlsx) من مجلد NetBase المحلي.\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nيمكنك أيضًا اختيار ملف XLSX محدد يدويًا.",
+  "exportingContacts": "جارٍ تصدير جهات الاتصال...",
+  "importingContacts": "جارٍ استيراد جهات الاتصال...",
+  "contactsExportedTo": "تم تصدير جهات الاتصال إلى {path}",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "فشل التصدير: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "فشل الاستيراد: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "نتائج الاستيراد",
+  "totalContactsProcessed": "إجمالي جهات الاتصال التي تمت معالجتها: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "تم الاستيراد بنجاح: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "الأخطاء: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "تفاصيل الخطأ:",
+  "andMoreErrors": "... و{count} أخطاء أخرى",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "اكتمل الاستيراد: تم استيراد {success}/{total} من جهات الاتصال",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

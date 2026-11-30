@@ -1,0 +1,330 @@
+{
+  "@@locale": "ga",
+  "appTitle": "NetBase",
+  "home": "Baile",
+  "addContact": "Cuir teagmhálaí leis",
+  "editContact": "Cuir teagmhálaí in eagar",
+  "tags": "Clibeanna",
+  "settings": "Socruithe",
+  "appearance": "Cuma",
+  "language": "Teanga",
+  "systemDefault": "Réamhshocrú an chórais",
+  "followsDeviceLanguage": "Úsáideann teanga do ghléis",
+  "darkMode": "Mód Dorcha",
+  "enabled": "Cumasaithe",
+  "disabled": "Díchumasaithe",
+  "xlsxExportStyle": "Stíl easpórtála XLSX",
+  "premiumAppearance": "Cuma phréimhe",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Ceangail Google Drive",
+  "createBackupAndEnableAutoBackup": "Cruthaigh comhad cúltaca agus cumasaigh Cúltaca Uathoibríoch",
+  "googleDriveError": "Earráid Google Drive",
+  "googleDriveConnected": "Google Drive ceangailte",
+  "connectedAccount": "Cuntas ceangailte",
+  "autoBackup": "Cúltaca Uathoibríoch",
+  "backupNow": "Déan cúltaca anois",
+  "saveCurrentXlsxToGoogleDrive": "Sábháil an XLSX reatha ar Google Drive",
+  "restoreFromGoogleDrive": "Athchóirigh ó Google Drive",
+  "importNewestXlsxFromGoogleDrive": "Iompórtáil an XLSX is déanaí ó Google Drive",
+  "disconnectGoogleDrive": "Dícheangail Google Drive",
+  "turnsOffAutoBackup": "Múchann sé Cúltaca Uathoibríoch ar an ngléas seo",
+  "lastDriveWarning": "Rabhadh Drive deireanach",
+  "dataManagement": "Bainistíocht Sonraí",
+  "exportContacts": "Easpórtáil Teagmhálaithe",
+  "importContacts": "Iompórtáil Teagmhálaithe",
+  "saveXlsxToLocalNetBaseFolder": "Sábháil XLSX i bhfillteán áitiúil NetBase",
+  "importLatestXlsxFromNetBaseFolder": "Iompórtáil an XLSX is déanaí ó fhillteán NetBase",
+  "statistics": "Staitisticí",
+  "totalContacts": "Teagmhálaithe san iomlán",
+  "favoriteContacts": "Teagmhálaithe is ansa leat",
+  "totalTags": "Clibeanna san iomlán",
+  "about": "Maidir leis",
+  "appVersion": "Leagan an aip",
+  "privacyPolicy": "Polasaí Príobháideachais",
+  "helpAndSupport": "Cabhair agus Tacaíocht",
+  "privacyPolicyBody": "Polasaí Príobháideachais NetBase\n\n1. Bailiú Sonraí\nStórálann NetBase d'fhaisnéis teagmhála go háitiúil ar do ghléas. Ní bhailímid ná ní sheolaimid do shonraí pearsanta chuig freastalaithe seachtracha.\n\n2. Stóráil Sonraí\nStóráiltear gach sonra teagmhála go háitiúil i mbunachar SQLite. Teastaíonn do thoiliú soiléir le cúltaca roghnach Google Drive.\n\n3. Ceadanna\nD'fhéadfadh an aip ceadanna a iarraidh do theagmhálaithe, stóráil agus ceamara chun feidhmiúlacht iomlán a sholáthar.\n\n4. Seirbhísí Tríú Páirtí\nTá comhtháthú Google Drive roghnach agus leanann sé polasaí príobháideachais Google.",
+  "helpAndSupportBody": "Cabhair NetBase\n\nAg tosú:\n• Tapáil an cnaipe + chun do chéad teagmhálaí a chur leis\n• Úsáid clibeanna chun teagmhálaithe a eagrú de réir spéiseanna nó grúpaí\n• Svaidhpeáil ar chlé ar theagmhálaí chun é a mharcáil mar cheann is ansa leat\n• Svaidhpeáil ar dheis chun teagmhálaithe a scriosadh\n\nGnéithe:\n• Cuardaigh teagmhálaithe de réir ainm, ríomhphoist nó fóin\n• Scag de réir catagóirí agus clibeanna\n• Tacaíocht do théama dorcha agus geal\n• Stóráil sonraí áitiúil ar mhaithe le príobháideachas\n\nTuilleadh cabhrach uait?\nDéan teagmháil linn ag pat.zdziabek@gmail.com",
+  "cancel": "Cealaigh",
+  "ok": "OK",
+  "delete": "Scrios",
+  "close": "Dún",
+  "edit": "Cuir in eagar",
+  "share": "Comhroinn",
+  "save": "Sábháil",
+  "retry": "Bain triail eile as",
+  "undo": "Cealaigh",
+  "favorite": "Is ansa leat",
+  "unfavorite": "Bain ó na cinn is ansa leat",
+  "chooseFile": "Roghnaigh comhad",
+  "importLatest": "Iompórtáil an ceann is déanaí",
+  "export": "Easpórtáil",
+  "import": "Iompórtáil",
+  "contactsCount": "{count, plural, =0{0 teagmhálaí} =1{1 teagmhálaí} other{{count} teagmhálaí}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "Cuardaigh teagmhálaithe...",
+  "clearSearch": "Glan cuardach",
+  "showAllContacts": "Taispeáin gach teagmhálaí",
+  "showFavoritesOnly": "Taispeáin na cinn is ansa leat amháin",
+  "errorLoadingContacts": "Earráid agus teagmhálaithe á luchtú",
+  "noContactsFound": "Níor aimsíodh teagmhálaithe",
+  "noContactsYet": "Níl aon teagmhálaí ann fós",
+  "tryAdjustingFilters": "Bain triail as na scagairí a athrú",
+  "addFirstContactToStart": "Cuir do chéad teagmhálaí leis chun tosú",
+  "contactDeleted": "Scriosadh {name}",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{Nuashonraíodh {name}} false{Cuireadh {name} leis} other{Cuireadh {name} leis}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{Theip ar nuashonrú an teagmhálaí: {error}} false{Theip ar chur leis an teagmhálaí: {error}} other{Theip ar shábháil an teagmhálaí: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "Bunfhaisnéis",
+  "contactInformation": "Faisnéis Teagmhála",
+  "socialMedia": "Na Meáin Shóisialta",
+  "noSocialLinksAdded": "Níor cuireadh aon nasc sóisialta leis",
+  "addSocialLink": "Cuir nasc sóisialta leis",
+  "editSocialLink": "Cuir nasc sóisialta in eagar",
+  "platform": "Ardán",
+  "customPlatformName": "Ainm saincheaptha ardáin",
+  "profileUrl": "URL próifíle",
+  "urlCannotBeEmpty": "Ní féidir leis an URL a bheith folamh",
+  "other": "Eile",
+  "workInformation": "Faisnéis Oibre",
+  "organization": "Eagraíocht",
+  "additionalInformation": "Faisnéis Bhreise",
+  "addToFavorites": "Cuir leis na cinn is ansa leat",
+  "removeFromFavorites": "Bain ó na cinn is ansa leat",
+  "addedToFavorites": "Curtha leis na cinn is ansa leat",
+  "removedFromFavorites": "Bainte ó na cinn is ansa leat",
+  "copiedToClipboard": "Cóipeáilte chuig an ngearrthaisce",
+  "contactCopiedToClipboard": "Cóipeáladh an teagmhálaí chuig an ngearrthaisce",
+  "firstName": "Céadainm",
+  "lastName": "Sloinne",
+  "phone": "Fón",
+  "email": "Ríomhphost",
+  "address": "Seoladh",
+  "website": "Suíomh gréasáin",
+  "company": "Cuideachta",
+  "jobTitle": "Teideal poist",
+  "category": "Catagóir",
+  "categories": "Catagóirí",
+  "notes": "Nótaí",
+  "saveContact": "Sábháil teagmhálaí",
+  "saveChanges": "Sábháil athruithe",
+  "savingContact": "Teagmhálaí á shábháil...",
+  "savingChanges": "Athruithe á sábháil...",
+  "firstNameRequired": "Tá céadainm riachtanach",
+  "invalidEmail": "Cuir isteach ríomhphost bailí",
+  "invalidWebsite": "Cuir isteach suíomh gréasáin bailí",
+  "contactUpdated": "Nuashonraíodh an teagmhálaí",
+  "contactSaved": "Sábháladh an teagmhálaí",
+  "failedToSaveContact": "Theip ar shábháil an teagmhálaí",
+  "deleteContact": "Scrios teagmhálaí",
+  "confirmDeleteContact": "An bhfuil tú cinnte gur mhaith leat {name} a scriosadh?",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "Cuardaigh clibeanna...",
+  "createTag": "Cruthaigh clib",
+  "editTag": "Cuir clib in eagar",
+  "tagName": "Ainm clibe",
+  "enterTagName": "Cuir isteach ainm clibe",
+  "tagNameRequired": "Tá ainm clibe riachtanach",
+  "tagNameTooLong": "Ní mór ainm clibe a bheith 50 carachtar nó níos lú",
+  "color": "Dath",
+  "tagPreview": "Réamhamharc clibe",
+  "update": "Nuashonraigh",
+  "tagCreated": "Cruthaíodh an chlib \"{name}\"",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "Nuashonraíodh an chlib \"{name}\"",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "Scriosadh an chlib \"{name}\"",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "Theip ar chruthú na clibe: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "Theip ar nuashonrú na clibe: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "Theip ar scriosadh na clibe: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "Scrios clib",
+  "confirmDeleteTag": "An bhfuil tú cinnte gur mhaith leat \"{name}\" a scriosadh?",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "Tá an chlib seo in úsáid ag {count, plural, =1{1 teagmhálaí} other{{count} teagmhálaí}}. Bainfear í de gach teagmhálaí.",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "Níl aon chlib ann fós",
+  "noTagsFound": "Níor aimsíodh clibeanna",
+  "createFirstTag": "Cruthaigh do chéad chlib chun teagmhálaithe a eagrú",
+  "tryDifferentSearch": "Bain triail as téarma cuardaigh eile",
+  "tagContactCount": "{count, plural, =0{0 teagmhálaí} =1{1 teagmhálaí} other{{count} teagmhálaí}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "Cuardaigh nó cruthaigh clibeanna",
+  "selectedTags": "Clibeanna roghnaithe",
+  "availableTags": "Clibeanna ar fáil",
+  "createTagNamed": "Cruthaigh \"{name}\"",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "Pearsanta",
+  "categoryWork": "Obair",
+  "categoryFamily": "Teaghlach",
+  "categoryFriends": "Cairde",
+  "categoryBusiness": "Gnó",
+  "xlsxExportStylePremium": "Stíl easpórtála XLSX (Préimh)",
+  "xlsxStyleStandardLight": "Solas Caighdeánach",
+  "xlsxStyleDarkMode": "Mód Dorcha",
+  "xlsxStyleCorporateBlue": "Gorm Corparáideach",
+  "xlsxStyleEmeraldGreen": "Glas Smaragaid",
+  "xlsxStyleMidnightPurple": "Corcra Meán Oíche",
+  "xlsxStyleOceanTeal": "Teal Aigéin",
+  "xlsxStyleRoseGold": "Ór Rós",
+  "exportContactsDialog": "Sábhálfaidh NetBase comhad Excel (.xlsx) chuig:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nTá bileoga Contacts agus Tags sa chomhad.",
+  "importContactsDialog": "Iompórtáil an comhad Excel (.xlsx) is déanaí ón bhfillteán áitiúil NetBase.\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nIs féidir leat comhad XLSX ar leith a roghnú de láimh freisin.",
+  "exportingContacts": "Teagmhálaithe á n-easpórtáil...",
+  "importingContacts": "Teagmhálaithe á n-iompórtáil...",
+  "contactsExportedTo": "Easpórtáladh teagmhálaithe chuig {path}",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "Theip ar easpórtáil: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "Theip ar iompórtáil: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "Torthaí Iompórtála",
+  "totalContactsProcessed": "Teagmhálaithe próiseáilte san iomlán: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "Iompórtáladh go rathúil: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "Earráidí: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "Sonraí earráide:",
+  "andMoreErrors": "... agus {count} earráid eile",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "Iompórtáil críochnaithe: iompórtáladh {success}/{total} teagmhálaí",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

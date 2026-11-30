@@ -1,0 +1,330 @@
+{
+  "@@locale": "is",
+  "appTitle": "NetBase",
+  "home": "Heim",
+  "addContact": "Bæta við tengilið",
+  "editContact": "Breyta tengilið",
+  "tags": "Merki",
+  "settings": "Stillingar",
+  "appearance": "Útlit",
+  "language": "Tungumál",
+  "systemDefault": "Sjálfgefið kerfistungumál",
+  "followsDeviceLanguage": "Notar tungumál tækisins",
+  "darkMode": "Dökk stilling",
+  "enabled": "Virkt",
+  "disabled": "Óvirkt",
+  "xlsxExportStyle": "Útlitsstíll XLSX-útflutnings",
+  "premiumAppearance": "Premium-útlit",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Tengja Google Drive",
+  "createBackupAndEnableAutoBackup": "Búa til afritsskrá og virkja sjálfvirkt afrit",
+  "googleDriveError": "Google Drive-villa",
+  "googleDriveConnected": "Google Drive tengt",
+  "connectedAccount": "Tengdur reikningur",
+  "autoBackup": "Sjálfvirkt afrit",
+  "backupNow": "Taka afrit núna",
+  "saveCurrentXlsxToGoogleDrive": "Vista núverandi XLSX-skrá á Google Drive",
+  "restoreFromGoogleDrive": "Endurheimta úr Google Drive",
+  "importNewestXlsxFromGoogleDrive": "Flytja inn nýjustu XLSX-skrána úr Google Drive",
+  "disconnectGoogleDrive": "Aftengja Google Drive",
+  "turnsOffAutoBackup": "Slekkur á sjálfvirku afriti í þessu tæki",
+  "lastDriveWarning": "Síðasta Google Drive-viðvörun",
+  "dataManagement": "Gagnastjórnun",
+  "exportContacts": "Flytja út tengiliði",
+  "importContacts": "Flytja inn tengiliði",
+  "saveXlsxToLocalNetBaseFolder": "Vista XLSX í staðbundna NetBase-möppu",
+  "importLatestXlsxFromNetBaseFolder": "Flytja inn nýjustu XLSX-skrána úr NetBase-möppunni",
+  "statistics": "Tölfræði",
+  "totalContacts": "Tengiliðir alls",
+  "favoriteContacts": "Uppáhaldstengiliðir",
+  "totalTags": "Merki alls",
+  "about": "Um forritið",
+  "appVersion": "Útgáfa forrits",
+  "privacyPolicy": "Persónuverndarstefna",
+  "helpAndSupport": "Hjálp og aðstoð",
+  "privacyPolicyBody": "Persónuverndarstefna NetBase\n\n1. Gagnasöfnun\nNetBase vistar tengiliðaupplýsingar þínar staðbundið í tækinu þínu. Við söfnum ekki né sendum persónugögnin þín til ytri netþjóna.\n\n2. Geymsla gagna\nÖll tengiliðagögn eru vistuð staðbundið í SQLite-gagnagrunni. Valfrjálst Google Drive-afrit krefst skýrs samþykkis þíns.\n\n3. Heimildir\nForritið gæti beðið um heimildir fyrir tengiliðum, geymslu og myndavél til að veita fulla virkni.\n\n4. Þjónustur þriðja aðila\nSamþætting við Google Drive er valfrjáls og fylgir persónuverndarstefnu Google.",
+  "helpAndSupportBody": "NetBase-hjálp\n\nAð byrja:\n• Ýttu á + hnappinn til að bæta við fyrsta tengiliðnum\n• Notaðu merki til að skipuleggja tengiliði eftir áhugamálum eða hópum\n• Strjúktu til vinstri á tengilið til að merkja hann sem uppáhald\n• Strjúktu til hægri til að eyða tengilið\n\nEiginleikar:\n• Leitaðu að tengiliðum eftir nafni, tölvupósti eða símanúmeri\n• Síaðu eftir flokkum og merkjum\n• Stuðningur við dökkt og ljóst þema\n• Staðbundin gagnageymsla fyrir meiri persónuvernd\n\nÞarftu meiri hjálp?\nHafðu samband við okkur á pat.zdziabek@gmail.com",
+  "cancel": "Hætta við",
+  "ok": "Í lagi",
+  "delete": "Eyða",
+  "close": "Loka",
+  "edit": "Breyta",
+  "share": "Deila",
+  "save": "Vista",
+  "retry": "Reyna aftur",
+  "undo": "Afturkalla",
+  "favorite": "Uppáhald",
+  "unfavorite": "Fjarlægja úr uppáhaldi",
+  "chooseFile": "Velja skrá",
+  "importLatest": "Flytja inn nýjustu",
+  "export": "Flytja út",
+  "import": "Flytja inn",
+  "contactsCount": "{count, plural, =0{0 tengiliðir} =1{1 tengiliður} other{{count} tengiliðir}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "Leita í tengiliðum...",
+  "clearSearch": "Hreinsa leit",
+  "showAllContacts": "Sýna alla tengiliði",
+  "showFavoritesOnly": "Sýna aðeins uppáhald",
+  "errorLoadingContacts": "Villa við að hlaða tengiliðum",
+  "noContactsFound": "Engir tengiliðir fundust",
+  "noContactsYet": "Engir tengiliðir enn",
+  "tryAdjustingFilters": "Prófaðu að breyta síunum",
+  "addFirstContactToStart": "Bættu við fyrsta tengiliðnum til að byrja",
+  "contactDeleted": "{name} eytt",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{{name} uppfærður} false{{name} bætt við} other{{name} bætt við}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{Mistókst að uppfæra tengilið: {error}} false{Mistókst að bæta við tengilið: {error}} other{Mistókst að vista tengilið: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "Grunnupplýsingar",
+  "contactInformation": "Tengiliðaupplýsingar",
+  "socialMedia": "Samfélagsmiðlar",
+  "noSocialLinksAdded": "Engum samfélagsmiðlatenglum bætt við",
+  "addSocialLink": "Bæta við samfélagsmiðlatengli",
+  "editSocialLink": "Breyta samfélagsmiðlatengli",
+  "platform": "Vettvangur",
+  "customPlatformName": "Sérsniðið heiti vettvangs",
+  "profileUrl": "Slóð á prófíl",
+  "urlCannotBeEmpty": "Slóð má ekki vera tóm",
+  "other": "Annað",
+  "workInformation": "Vinnuupplýsingar",
+  "organization": "Stofnun",
+  "additionalInformation": "Viðbótarupplýsingar",
+  "addToFavorites": "Bæta í uppáhald",
+  "removeFromFavorites": "Fjarlægja úr uppáhaldi",
+  "addedToFavorites": "Bætt við uppáhald",
+  "removedFromFavorites": "Fjarlægt úr uppáhaldi",
+  "copiedToClipboard": "Afritað á klemmuspjald",
+  "contactCopiedToClipboard": "Tengiliður afritaður á klemmuspjald",
+  "firstName": "Fornafn",
+  "lastName": "Eftirnafn",
+  "phone": "Sími",
+  "email": "Tölvupóstur",
+  "address": "Heimilisfang",
+  "website": "Vefsíða",
+  "company": "Fyrirtæki",
+  "jobTitle": "Starfsheiti",
+  "category": "Flokkur",
+  "categories": "Flokkar",
+  "notes": "Athugasemdir",
+  "saveContact": "Vista tengilið",
+  "saveChanges": "Vista breytingar",
+  "savingContact": "Vista tengilið...",
+  "savingChanges": "Vista breytingar...",
+  "firstNameRequired": "Fornafn er áskilið",
+  "invalidEmail": "Sláðu inn gilt netfang",
+  "invalidWebsite": "Sláðu inn gilda vefsíðu",
+  "contactUpdated": "Tengiliður uppfærður",
+  "contactSaved": "Tengiliður vistaður",
+  "failedToSaveContact": "Mistókst að vista tengilið",
+  "deleteContact": "Eyða tengilið",
+  "confirmDeleteContact": "Ertu viss um að þú viljir eyða {name}?",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "Leita í merkjum...",
+  "createTag": "Búa til merki",
+  "editTag": "Breyta merki",
+  "tagName": "Heiti merkis",
+  "enterTagName": "Sláðu inn heiti merkis",
+  "tagNameRequired": "Heiti merkis er áskilið",
+  "tagNameTooLong": "Heiti merkis má vera að hámarki 50 stafir",
+  "color": "Litur",
+  "tagPreview": "Forskoðun merkis",
+  "update": "Uppfæra",
+  "tagCreated": "Merkið „{name}“ var búið til",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "Merkið „{name}“ var uppfært",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "Merkinu „{name}“ var eytt",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "Mistókst að búa til merki: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "Mistókst að uppfæra merki: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "Mistókst að eyða merki: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "Eyða merki",
+  "confirmDeleteTag": "Ertu viss um að þú viljir eyða „{name}“?",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "Þetta merki er notað af {count, plural, =1{1 tengilið} other{{count} tengiliðum}}. Það verður fjarlægt úr öllum tengiliðum.",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "Engin merki enn",
+  "noTagsFound": "Engin merki fundust",
+  "createFirstTag": "Búðu til fyrsta merkið til að skipuleggja tengiliði",
+  "tryDifferentSearch": "Prófaðu annað leitarorð",
+  "tagContactCount": "{count, plural, =0{0 tengiliðir} =1{1 tengiliður} other{{count} tengiliðir}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "Leita að eða búa til merki",
+  "selectedTags": "Valin merki",
+  "availableTags": "Tiltæk merki",
+  "createTagNamed": "Búa til „{name}“",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "Persónulegt",
+  "categoryWork": "Vinna",
+  "categoryFamily": "Fjölskylda",
+  "categoryFriends": "Vinir",
+  "categoryBusiness": "Viðskipti",
+  "xlsxExportStylePremium": "Útlitsstíll XLSX-útflutnings (Premium)",
+  "xlsxStyleStandardLight": "Staðlað ljóst",
+  "xlsxStyleDarkMode": "Dökk stilling",
+  "xlsxStyleCorporateBlue": "Fyrirtækjablár",
+  "xlsxStyleEmeraldGreen": "Smaragðsgrænn",
+  "xlsxStyleMidnightPurple": "Miðnæturfjólublár",
+  "xlsxStyleOceanTeal": "Hafblárgrænn",
+  "xlsxStyleRoseGold": "Rósagull",
+  "exportContactsDialog": "NetBase vistar Excel-skrá (.xlsx) á:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nSkráin inniheldur blöðin Contacts og Tags.",
+  "importContactsDialog": "Flytja inn nýjustu Excel-skrána (.xlsx) úr staðbundnu NetBase-möppunni.\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nÞú getur einnig valið ákveðna XLSX-skrá handvirkt.",
+  "exportingContacts": "Flyt út tengiliði...",
+  "importingContacts": "Flyt inn tengiliði...",
+  "contactsExportedTo": "Tengiliðir fluttir út í {path}",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "Útflutningur mistókst: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "Innflutningur mistókst: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "Niðurstöður innflutnings",
+  "totalContactsProcessed": "Tengiliðir unnir alls: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "Tókst að flytja inn: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "Villur: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "Upplýsingar um villur:",
+  "andMoreErrors": "... og {count} villur til viðbótar",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "Innflutningi lokið: {success}/{total} tengiliðir fluttir inn",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

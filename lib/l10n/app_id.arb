@@ -1,0 +1,330 @@
+{
+  "@@locale": "id",
+  "appTitle": "NetBase",
+  "home": "Beranda",
+  "addContact": "Tambah Kontak",
+  "editContact": "Edit Kontak",
+  "tags": "Tag",
+  "settings": "Pengaturan",
+  "appearance": "Tampilan",
+  "language": "Bahasa",
+  "systemDefault": "Default sistem",
+  "followsDeviceLanguage": "Menggunakan bahasa perangkat Anda",
+  "darkMode": "Mode Gelap",
+  "enabled": "Aktif",
+  "disabled": "Nonaktif",
+  "xlsxExportStyle": "Gaya Ekspor XLSX",
+  "premiumAppearance": "Tampilan Premium",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Hubungkan Google Drive",
+  "createBackupAndEnableAutoBackup": "Buat file cadangan dan aktifkan Cadangan Otomatis",
+  "googleDriveError": "Kesalahan Google Drive",
+  "googleDriveConnected": "Google Drive terhubung",
+  "connectedAccount": "Akun terhubung",
+  "autoBackup": "Cadangan Otomatis",
+  "backupNow": "Cadangkan sekarang",
+  "saveCurrentXlsxToGoogleDrive": "Simpan XLSX saat ini ke Google Drive",
+  "restoreFromGoogleDrive": "Pulihkan dari Google Drive",
+  "importNewestXlsxFromGoogleDrive": "Impor XLSX terbaru dari Google Drive",
+  "disconnectGoogleDrive": "Putuskan Google Drive",
+  "turnsOffAutoBackup": "Mematikan Cadangan Otomatis di perangkat ini",
+  "lastDriveWarning": "Peringatan Drive terakhir",
+  "dataManagement": "Manajemen Data",
+  "exportContacts": "Ekspor Kontak",
+  "importContacts": "Impor Kontak",
+  "saveXlsxToLocalNetBaseFolder": "Simpan XLSX ke folder NetBase lokal",
+  "importLatestXlsxFromNetBaseFolder": "Impor XLSX terbaru dari folder NetBase",
+  "statistics": "Statistik",
+  "totalContacts": "Total Kontak",
+  "favoriteContacts": "Kontak Favorit",
+  "totalTags": "Total Tag",
+  "about": "Tentang",
+  "appVersion": "Versi Aplikasi",
+  "privacyPolicy": "Kebijakan Privasi",
+  "helpAndSupport": "Bantuan & Dukungan",
+  "privacyPolicyBody": "Kebijakan Privasi NetBase\n\n1. Pengumpulan Data\nNetBase menyimpan informasi kontak Anda secara lokal di perangkat Anda. Kami tidak mengumpulkan atau mengirim data pribadi Anda ke server eksternal.\n\n2. Penyimpanan Data\nSemua data kontak disimpan secara lokal menggunakan database SQLite. Cadangan Google Drive opsional memerlukan persetujuan eksplisit dari Anda.\n\n3. Izin\nAplikasi dapat meminta izin untuk kontak, penyimpanan, dan kamera agar semua fitur dapat berfungsi.\n\n4. Layanan Pihak Ketiga\nIntegrasi Google Drive bersifat opsional dan mengikuti kebijakan privasi Google.",
+  "helpAndSupportBody": "Bantuan NetBase\n\nMemulai:\n• Ketuk tombol + untuk menambahkan kontak pertama Anda\n• Gunakan tag untuk mengatur kontak berdasarkan minat atau grup\n• Geser kontak ke kiri untuk menandainya sebagai favorit\n• Geser kontak ke kanan untuk menghapusnya\n\nFitur:\n• Cari kontak berdasarkan nama, email, atau telepon\n• Filter berdasarkan kategori dan tag\n• Dukungan tema gelap/terang\n• Penyimpanan data lokal untuk privasi\n\nButuh bantuan lagi?\nHubungi kami di pat.zdziabek@gmail.com",
+  "cancel": "Batal",
+  "ok": "OK",
+  "delete": "Hapus",
+  "close": "Tutup",
+  "edit": "Edit",
+  "share": "Bagikan",
+  "save": "Simpan",
+  "retry": "Coba lagi",
+  "undo": "Urungkan",
+  "favorite": "Favorit",
+  "unfavorite": "Hapus dari favorit",
+  "chooseFile": "Pilih File",
+  "importLatest": "Impor Terbaru",
+  "export": "Ekspor",
+  "import": "Impor",
+  "contactsCount": "{count, plural, =0{0 kontak} =1{1 kontak} other{{count} kontak}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "Cari kontak...",
+  "clearSearch": "Hapus pencarian",
+  "showAllContacts": "Tampilkan semua kontak",
+  "showFavoritesOnly": "Tampilkan favorit saja",
+  "errorLoadingContacts": "Kesalahan saat memuat kontak",
+  "noContactsFound": "Kontak tidak ditemukan",
+  "noContactsYet": "Belum ada kontak",
+  "tryAdjustingFilters": "Coba sesuaikan filter Anda",
+  "addFirstContactToStart": "Tambahkan kontak pertama Anda untuk memulai",
+  "contactDeleted": "{name} dihapus",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{{name} diperbarui} false{{name} berhasil ditambahkan} other{{name} disimpan}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{Gagal memperbarui kontak: {error}} false{Gagal menambahkan kontak: {error}} other{Gagal menyimpan kontak: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "Informasi Dasar",
+  "contactInformation": "Informasi Kontak",
+  "socialMedia": "Media Sosial",
+  "noSocialLinksAdded": "Belum ada tautan sosial yang ditambahkan",
+  "addSocialLink": "Tambah tautan sosial",
+  "editSocialLink": "Edit Tautan Sosial",
+  "platform": "Platform",
+  "customPlatformName": "Nama platform khusus",
+  "profileUrl": "URL profil",
+  "urlCannotBeEmpty": "URL tidak boleh kosong",
+  "other": "Lainnya",
+  "workInformation": "Informasi Pekerjaan",
+  "organization": "Organisasi",
+  "additionalInformation": "Informasi Tambahan",
+  "addToFavorites": "Tambahkan ke favorit",
+  "removeFromFavorites": "Hapus dari favorit",
+  "addedToFavorites": "Ditambahkan ke favorit",
+  "removedFromFavorites": "Dihapus dari favorit",
+  "copiedToClipboard": "Disalin ke papan klip",
+  "contactCopiedToClipboard": "Kontak disalin ke papan klip",
+  "firstName": "Nama Depan",
+  "lastName": "Nama Belakang",
+  "phone": "Telepon",
+  "email": "Email",
+  "address": "Alamat",
+  "website": "Situs web",
+  "company": "Perusahaan",
+  "jobTitle": "Jabatan",
+  "category": "Kategori",
+  "categories": "Kategori",
+  "notes": "Catatan",
+  "saveContact": "Simpan Kontak",
+  "saveChanges": "Simpan Perubahan",
+  "savingContact": "Menyimpan kontak...",
+  "savingChanges": "Menyimpan perubahan...",
+  "firstNameRequired": "Nama depan wajib diisi",
+  "invalidEmail": "Masukkan email yang valid",
+  "invalidWebsite": "Masukkan situs web yang valid",
+  "contactUpdated": "Kontak diperbarui",
+  "contactSaved": "Kontak disimpan",
+  "failedToSaveContact": "Gagal menyimpan kontak",
+  "deleteContact": "Hapus Kontak",
+  "confirmDeleteContact": "Anda yakin ingin menghapus {name}?",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "Cari tag...",
+  "createTag": "Buat Tag",
+  "editTag": "Edit Tag",
+  "tagName": "Nama Tag",
+  "enterTagName": "Masukkan nama tag",
+  "tagNameRequired": "Nama tag wajib diisi",
+  "tagNameTooLong": "Nama tag harus 50 karakter atau kurang",
+  "color": "Warna",
+  "tagPreview": "Pratinjau Tag",
+  "update": "Perbarui",
+  "tagCreated": "Tag \"{name}\" dibuat",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "Tag \"{name}\" diperbarui",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "Tag \"{name}\" dihapus",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "Gagal membuat tag: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "Gagal memperbarui tag: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "Gagal menghapus tag: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "Hapus Tag",
+  "confirmDeleteTag": "Anda yakin ingin menghapus \"{name}\"?",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "Tag ini digunakan oleh {count, plural, =1{1 kontak} other{{count} kontak}}. Tag akan dihapus dari semua kontak.",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "Belum ada tag",
+  "noTagsFound": "Tag tidak ditemukan",
+  "createFirstTag": "Buat tag pertama Anda untuk mengatur kontak",
+  "tryDifferentSearch": "Coba kata pencarian lain",
+  "tagContactCount": "{count, plural, =0{0 kontak} =1{1 kontak} other{{count} kontak}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "Cari atau buat tag",
+  "selectedTags": "Tag Terpilih",
+  "availableTags": "Tag Tersedia",
+  "createTagNamed": "Buat \"{name}\"",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "Pribadi",
+  "categoryWork": "Pekerjaan",
+  "categoryFamily": "Keluarga",
+  "categoryFriends": "Teman",
+  "categoryBusiness": "Bisnis",
+  "xlsxExportStylePremium": "Gaya Ekspor XLSX (Premium)",
+  "xlsxStyleStandardLight": "Terang Standar",
+  "xlsxStyleDarkMode": "Mode Gelap",
+  "xlsxStyleCorporateBlue": "Biru Korporat",
+  "xlsxStyleEmeraldGreen": "Hijau Zamrud",
+  "xlsxStyleMidnightPurple": "Ungu Tengah Malam",
+  "xlsxStyleOceanTeal": "Teal Laut",
+  "xlsxStyleRoseGold": "Rose Gold",
+  "exportContactsDialog": "NetBase akan menyimpan file Excel (.xlsx) ke:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nFile berisi sheet Contacts dan Tags.",
+  "importContactsDialog": "Impor file Excel (.xlsx) terbaru dari folder NetBase lokal.\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nAnda juga dapat memilih file XLSX tertentu secara manual.",
+  "exportingContacts": "Mengekspor kontak...",
+  "importingContacts": "Mengimpor kontak...",
+  "contactsExportedTo": "Kontak diekspor ke {path}",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "Ekspor gagal: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "Impor gagal: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "Hasil Impor",
+  "totalContactsProcessed": "Total kontak diproses: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "Berhasil diimpor: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "Kesalahan: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "Detail kesalahan:",
+  "andMoreErrors": "... dan {count} kesalahan lagi",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "Impor selesai: {success}/{total} kontak diimpor",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

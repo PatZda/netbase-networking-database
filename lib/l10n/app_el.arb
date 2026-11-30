@@ -1,0 +1,330 @@
+{
+  "@@locale": "el",
+  "appTitle": "NetBase",
+  "home": "Αρχική",
+  "addContact": "Προσθήκη επαφής",
+  "editContact": "Επεξεργασία επαφής",
+  "tags": "Ετικέτες",
+  "settings": "Ρυθμίσεις",
+  "appearance": "Εμφάνιση",
+  "language": "Γλώσσα",
+  "systemDefault": "Προεπιλογή συστήματος",
+  "followsDeviceLanguage": "Χρησιμοποιεί τη γλώσσα της συσκευής",
+  "darkMode": "Σκοτεινή λειτουργία",
+  "enabled": "Ενεργό",
+  "disabled": "Ανενεργό",
+  "xlsxExportStyle": "Στυλ εξαγωγής XLSX",
+  "premiumAppearance": "Premium εμφάνιση",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Σύνδεση με Google Drive",
+  "createBackupAndEnableAutoBackup": "Δημιουργία αρχείου αντιγράφου και ενεργοποίηση Αυτόματου αντιγράφου",
+  "googleDriveError": "Σφάλμα Google Drive",
+  "googleDriveConnected": "Το Google Drive συνδέθηκε",
+  "connectedAccount": "Συνδεδεμένος λογαριασμός",
+  "autoBackup": "Αυτόματο αντίγραφο",
+  "backupNow": "Δημιουργία αντιγράφου τώρα",
+  "saveCurrentXlsxToGoogleDrive": "Αποθήκευση του τρέχοντος XLSX στο Google Drive",
+  "restoreFromGoogleDrive": "Επαναφορά από Google Drive",
+  "importNewestXlsxFromGoogleDrive": "Εισαγωγή του νεότερου XLSX από το Google Drive",
+  "disconnectGoogleDrive": "Αποσύνδεση Google Drive",
+  "turnsOffAutoBackup": "Απενεργοποιεί το Αυτόματο αντίγραφο σε αυτήν τη συσκευή",
+  "lastDriveWarning": "Τελευταία προειδοποίηση Drive",
+  "dataManagement": "Διαχείριση δεδομένων",
+  "exportContacts": "Εξαγωγή επαφών",
+  "importContacts": "Εισαγωγή επαφών",
+  "saveXlsxToLocalNetBaseFolder": "Αποθήκευση XLSX στον τοπικό φάκελο NetBase",
+  "importLatestXlsxFromNetBaseFolder": "Εισαγωγή του νεότερου XLSX από τον φάκελο NetBase",
+  "statistics": "Στατιστικά",
+  "totalContacts": "Σύνολο επαφών",
+  "favoriteContacts": "Αγαπημένες επαφές",
+  "totalTags": "Σύνολο ετικετών",
+  "about": "Σχετικά",
+  "appVersion": "Έκδοση εφαρμογής",
+  "privacyPolicy": "Πολιτική απορρήτου",
+  "helpAndSupport": "Βοήθεια και υποστήριξη",
+  "privacyPolicyBody": "Πολιτική απορρήτου NetBase\n\n1. Συλλογή δεδομένων\nΤο NetBase αποθηκεύει τα στοιχεία των επαφών σας τοπικά στη συσκευή σας. Δεν συλλέγουμε ούτε μεταδίδουμε τα προσωπικά σας δεδομένα σε εξωτερικούς διακομιστές.\n\n2. Αποθήκευση δεδομένων\nΌλα τα δεδομένα επαφών αποθηκεύονται τοπικά σε βάση δεδομένων SQLite. Το προαιρετικό αντίγραφο ασφαλείας στο Google Drive απαιτεί τη ρητή συγκατάθεσή σας.\n\n3. Δικαιώματα\nΗ εφαρμογή μπορεί να ζητήσει δικαιώματα για επαφές, αποθηκευτικό χώρο και κάμερα ώστε να παρέχει πλήρη λειτουργικότητα.\n\n4. Υπηρεσίες τρίτων\nΗ ενσωμάτωση με το Google Drive είναι προαιρετική και ακολουθεί την πολιτική απορρήτου της Google.",
+  "helpAndSupportBody": "Βοήθεια NetBase\n\nΞεκινώντας:\n• Πατήστε το κουμπί + για να προσθέσετε την πρώτη σας επαφή\n• Χρησιμοποιήστε ετικέτες για να οργανώσετε επαφές ανά ενδιαφέροντα ή ομάδες\n• Σύρετε μια επαφή αριστερά για να τη σημάνετε ως αγαπημένη\n• Σύρετε μια επαφή δεξιά για να τη διαγράψετε\n\nΛειτουργίες:\n• Αναζήτηση επαφών με όνομα, email ή τηλέφωνο\n• Φιλτράρισμα ανά κατηγορίες και ετικέτες\n• Υποστήριξη σκοτεινού/φωτεινού θέματος\n• Τοπική αποθήκευση δεδομένων για ιδιωτικότητα\n\nΧρειάζεστε περισσότερη βοήθεια;\nΕπικοινωνήστε μαζί μας στο pat.zdziabek@gmail.com",
+  "cancel": "Ακύρωση",
+  "ok": "OK",
+  "delete": "Διαγραφή",
+  "close": "Κλείσιμο",
+  "edit": "Επεξεργασία",
+  "share": "Κοινή χρήση",
+  "save": "Αποθήκευση",
+  "retry": "Δοκιμή ξανά",
+  "undo": "Αναίρεση",
+  "favorite": "Αγαπημένο",
+  "unfavorite": "Αφαίρεση από αγαπημένα",
+  "chooseFile": "Επιλογή αρχείου",
+  "importLatest": "Εισαγωγή νεότερου",
+  "export": "Εξαγωγή",
+  "import": "Εισαγωγή",
+  "contactsCount": "{count, plural, =0{0 επαφές} =1{1 επαφή} other{{count} επαφές}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "Αναζήτηση επαφών...",
+  "clearSearch": "Εκκαθάριση αναζήτησης",
+  "showAllContacts": "Εμφάνιση όλων των επαφών",
+  "showFavoritesOnly": "Εμφάνιση μόνο αγαπημένων",
+  "errorLoadingContacts": "Σφάλμα φόρτωσης επαφών",
+  "noContactsFound": "Δεν βρέθηκαν επαφές",
+  "noContactsYet": "Δεν υπάρχουν ακόμα επαφές",
+  "tryAdjustingFilters": "Δοκιμάστε να αλλάξετε τα φίλτρα",
+  "addFirstContactToStart": "Προσθέστε την πρώτη σας επαφή για να ξεκινήσετε",
+  "contactDeleted": "Το {name} διαγράφηκε",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{Το {name} ενημερώθηκε} false{Το {name} προστέθηκε με επιτυχία} other{Το {name} αποθηκεύτηκε}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{Δεν ήταν δυνατή η ενημέρωση της επαφής: {error}} false{Δεν ήταν δυνατή η προσθήκη της επαφής: {error}} other{Δεν ήταν δυνατή η αποθήκευση της επαφής: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "Βασικές πληροφορίες",
+  "contactInformation": "Στοιχεία επικοινωνίας",
+  "socialMedia": "Κοινωνικά δίκτυα",
+  "noSocialLinksAdded": "Δεν έχουν προστεθεί κοινωνικοί σύνδεσμοι",
+  "addSocialLink": "Προσθήκη κοινωνικού συνδέσμου",
+  "editSocialLink": "Επεξεργασία κοινωνικού συνδέσμου",
+  "platform": "Πλατφόρμα",
+  "customPlatformName": "Προσαρμοσμένο όνομα πλατφόρμας",
+  "profileUrl": "URL προφίλ",
+  "urlCannotBeEmpty": "Το URL δεν μπορεί να είναι κενό",
+  "other": "Άλλο",
+  "workInformation": "Πληροφορίες εργασίας",
+  "organization": "Οργανισμός",
+  "additionalInformation": "Πρόσθετες πληροφορίες",
+  "addToFavorites": "Προσθήκη στα αγαπημένα",
+  "removeFromFavorites": "Αφαίρεση από αγαπημένα",
+  "addedToFavorites": "Προστέθηκε στα αγαπημένα",
+  "removedFromFavorites": "Αφαιρέθηκε από αγαπημένα",
+  "copiedToClipboard": "Αντιγράφηκε στο πρόχειρο",
+  "contactCopiedToClipboard": "Η επαφή αντιγράφηκε στο πρόχειρο",
+  "firstName": "Όνομα",
+  "lastName": "Επώνυμο",
+  "phone": "Τηλέφωνο",
+  "email": "Email",
+  "address": "Διεύθυνση",
+  "website": "Ιστότοπος",
+  "company": "Εταιρεία",
+  "jobTitle": "Θέση εργασίας",
+  "category": "Κατηγορία",
+  "categories": "Κατηγορίες",
+  "notes": "Σημειώσεις",
+  "saveContact": "Αποθήκευση επαφής",
+  "saveChanges": "Αποθήκευση αλλαγών",
+  "savingContact": "Αποθήκευση επαφής...",
+  "savingChanges": "Αποθήκευση αλλαγών...",
+  "firstNameRequired": "Το όνομα είναι υποχρεωτικό",
+  "invalidEmail": "Εισαγάγετε έγκυρο email",
+  "invalidWebsite": "Εισαγάγετε έγκυρο ιστότοπο",
+  "contactUpdated": "Η επαφή ενημερώθηκε",
+  "contactSaved": "Η επαφή αποθηκεύτηκε",
+  "failedToSaveContact": "Δεν ήταν δυνατή η αποθήκευση της επαφής",
+  "deleteContact": "Διαγραφή επαφής",
+  "confirmDeleteContact": "Είστε σίγουροι ότι θέλετε να διαγράψετε το {name};",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "Αναζήτηση ετικετών...",
+  "createTag": "Δημιουργία ετικέτας",
+  "editTag": "Επεξεργασία ετικέτας",
+  "tagName": "Όνομα ετικέτας",
+  "enterTagName": "Εισαγάγετε όνομα ετικέτας",
+  "tagNameRequired": "Το όνομα ετικέτας είναι υποχρεωτικό",
+  "tagNameTooLong": "Το όνομα ετικέτας πρέπει να έχει έως 50 χαρακτήρες",
+  "color": "Χρώμα",
+  "tagPreview": "Προεπισκόπηση ετικέτας",
+  "update": "Ενημέρωση",
+  "tagCreated": "Η ετικέτα \"{name}\" δημιουργήθηκε",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "Η ετικέτα \"{name}\" ενημερώθηκε",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "Η ετικέτα \"{name}\" διαγράφηκε",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "Δεν ήταν δυνατή η δημιουργία ετικέτας: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "Δεν ήταν δυνατή η ενημέρωση ετικέτας: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "Δεν ήταν δυνατή η διαγραφή ετικέτας: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "Διαγραφή ετικέτας",
+  "confirmDeleteTag": "Είστε σίγουροι ότι θέλετε να διαγράψετε την ετικέτα \"{name}\";",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "Αυτή η ετικέτα χρησιμοποιείται από {count, plural, =1{1 επαφή} other{{count} επαφές}}. Θα αφαιρεθεί από όλες τις επαφές.",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "Δεν υπάρχουν ακόμα ετικέτες",
+  "noTagsFound": "Δεν βρέθηκαν ετικέτες",
+  "createFirstTag": "Δημιουργήστε την πρώτη σας ετικέτα για να οργανώσετε επαφές",
+  "tryDifferentSearch": "Δοκιμάστε διαφορετικό όρο αναζήτησης",
+  "tagContactCount": "{count, plural, =0{0 επαφές} =1{1 επαφή} other{{count} επαφές}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "Αναζήτηση ή δημιουργία ετικετών",
+  "selectedTags": "Επιλεγμένες ετικέτες",
+  "availableTags": "Διαθέσιμες ετικέτες",
+  "createTagNamed": "Δημιουργία \"{name}\"",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "Προσωπικά",
+  "categoryWork": "Εργασία",
+  "categoryFamily": "Οικογένεια",
+  "categoryFriends": "Φίλοι",
+  "categoryBusiness": "Επιχείρηση",
+  "xlsxExportStylePremium": "Στυλ εξαγωγής XLSX (Premium)",
+  "xlsxStyleStandardLight": "Τυπικό φωτεινό",
+  "xlsxStyleDarkMode": "Σκοτεινή λειτουργία",
+  "xlsxStyleCorporateBlue": "Εταιρικό μπλε",
+  "xlsxStyleEmeraldGreen": "Σμαραγδί",
+  "xlsxStyleMidnightPurple": "Μεσονύχτιο μωβ",
+  "xlsxStyleOceanTeal": "Ωκεάνιο πετρόλ",
+  "xlsxStyleRoseGold": "Ροζ χρυσό",
+  "exportContactsDialog": "Το NetBase θα αποθηκεύσει ένα αρχείο Excel (.xlsx) σε:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nΤο αρχείο περιέχει τα φύλλα Contacts και Tags.",
+  "importContactsDialog": "Εισαγάγετε το νεότερο αρχείο Excel (.xlsx) από τον τοπικό φάκελο NetBase.\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nΜπορείτε επίσης να επιλέξετε χειροκίνητα ένα συγκεκριμένο αρχείο XLSX.",
+  "exportingContacts": "Εξαγωγή επαφών...",
+  "importingContacts": "Εισαγωγή επαφών...",
+  "contactsExportedTo": "Οι επαφές εξήχθησαν στο {path}",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "Η εξαγωγή απέτυχε: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "Η εισαγωγή απέτυχε: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "Αποτελέσματα εισαγωγής",
+  "totalContactsProcessed": "Σύνολο επαφών που επεξεργάστηκαν: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "Εισήχθησαν με επιτυχία: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "Σφάλματα: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "Λεπτομέρειες σφάλματος:",
+  "andMoreErrors": "... και {count} ακόμα σφάλματα",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "Η εισαγωγή ολοκληρώθηκε: εισήχθησαν {success}/{total} επαφές",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

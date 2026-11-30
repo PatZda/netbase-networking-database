@@ -1,0 +1,330 @@
+{
+  "@@locale": "bg",
+  "appTitle": "NetBase",
+  "home": "Начало",
+  "addContact": "Добавяне на контакт",
+  "editContact": "Редактиране на контакт",
+  "tags": "Тагове",
+  "settings": "Настройки",
+  "appearance": "Външен вид",
+  "language": "Език",
+  "systemDefault": "Системен език",
+  "followsDeviceLanguage": "Използва езика на устройството",
+  "darkMode": "Тъмен режим",
+  "enabled": "Включено",
+  "disabled": "Изключено",
+  "xlsxExportStyle": "Стил за експортиране XLSX",
+  "premiumAppearance": "Премиум външен вид",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Свързване с Google Drive",
+  "createBackupAndEnableAutoBackup": "Създаване на файл за архив и включване на автоматичен архив",
+  "googleDriveError": "Грешка в Google Drive",
+  "googleDriveConnected": "Google Drive е свързан",
+  "connectedAccount": "Свързан акаунт",
+  "autoBackup": "Автоматичен архив",
+  "backupNow": "Архивирай сега",
+  "saveCurrentXlsxToGoogleDrive": "Запазване на текущия XLSX в Google Drive",
+  "restoreFromGoogleDrive": "Възстановяване от Google Drive",
+  "importNewestXlsxFromGoogleDrive": "Импортиране на най-новия XLSX от Google Drive",
+  "disconnectGoogleDrive": "Прекъсване на Google Drive",
+  "turnsOffAutoBackup": "Изключва автоматичния архив на това устройство",
+  "lastDriveWarning": "Последно предупреждение от Drive",
+  "dataManagement": "Управление на данни",
+  "exportContacts": "Експортиране на контакти",
+  "importContacts": "Импортиране на контакти",
+  "saveXlsxToLocalNetBaseFolder": "Запазване на XLSX в локалната папка NetBase",
+  "importLatestXlsxFromNetBaseFolder": "Импортиране на най-новия XLSX от папката NetBase",
+  "statistics": "Статистика",
+  "totalContacts": "Общо контакти",
+  "favoriteContacts": "Любими контакти",
+  "totalTags": "Общо тагове",
+  "about": "За приложението",
+  "appVersion": "Версия на приложението",
+  "privacyPolicy": "Политика за поверителност",
+  "helpAndSupport": "Помощ и поддръжка",
+  "privacyPolicyBody": "Политика за поверителност на NetBase\n\n1. Събиране на данни\nNetBase съхранява информацията за контактите ви локално на вашето устройство. Не събираме и не изпращаме личните ви данни към външни сървъри.\n\n2. Съхранение на данни\nВсички данни за контактите се съхраняват локално чрез SQLite база данни. Незадължителният архив в Google Drive изисква вашето изрично съгласие.\n\n3. Разрешения\nПриложението може да поиска разрешения за контакти, хранилище и камера, за да предостави пълна функционалност.\n\n4. Услуги на трети страни\nИнтеграцията с Google Drive е незадължителна и следва политиката за поверителност на Google.",
+  "helpAndSupportBody": "Помощ за NetBase\n\nПърви стъпки:\n• Докоснете бутона +, за да добавите първия си контакт\n• Използвайте тагове, за да организирате контактите по интереси или групи\n• Плъзнете контакт наляво, за да го маркирате като любим\n• Плъзнете контакт надясно, за да го изтриете\n\nФункции:\n• Търсене на контакти по име, имейл или телефон\n• Филтриране по категории и тагове\n• Поддръжка на тъмна/светла тема\n• Локално съхранение на данни за поверителност\n\nНуждаете се от още помощ?\nСвържете се с нас на pat.zdziabek@gmail.com",
+  "cancel": "Отказ",
+  "ok": "OK",
+  "delete": "Изтриване",
+  "close": "Затваряне",
+  "edit": "Редактиране",
+  "share": "Споделяне",
+  "save": "Запазване",
+  "retry": "Опитайте отново",
+  "undo": "Отмяна",
+  "favorite": "Любим",
+  "unfavorite": "Премахване от любими",
+  "chooseFile": "Избор на файл",
+  "importLatest": "Импортиране на най-новия",
+  "export": "Експорт",
+  "import": "Импорт",
+  "contactsCount": "{count, plural, =0{0 контакта} =1{1 контакт} other{{count} контакта}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "Търсене в контакти...",
+  "clearSearch": "Изчистване на търсенето",
+  "showAllContacts": "Показване на всички контакти",
+  "showFavoritesOnly": "Показване само на любими",
+  "errorLoadingContacts": "Грешка при зареждане на контакти",
+  "noContactsFound": "Не са намерени контакти",
+  "noContactsYet": "Все още няма контакти",
+  "tryAdjustingFilters": "Опитайте да промените филтрите",
+  "addFirstContactToStart": "Добавете първия си контакт, за да започнете",
+  "contactDeleted": "{name} е изтрит",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{{name} е обновен} false{{name} е добавен успешно} other{{name} е запазен}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{Контактът не можа да бъде обновен: {error}} false{Контактът не можа да бъде добавен: {error}} other{Контактът не можа да бъде запазен: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "Основна информация",
+  "contactInformation": "Информация за контакт",
+  "socialMedia": "Социални мрежи",
+  "noSocialLinksAdded": "Няма добавени социални връзки",
+  "addSocialLink": "Добавяне на социална връзка",
+  "editSocialLink": "Редактиране на социална връзка",
+  "platform": "Платформа",
+  "customPlatformName": "Потребителско име на платформа",
+  "profileUrl": "URL на профил",
+  "urlCannotBeEmpty": "URL адресът не може да бъде празен",
+  "other": "Друго",
+  "workInformation": "Работна информация",
+  "organization": "Организация",
+  "additionalInformation": "Допълнителна информация",
+  "addToFavorites": "Добавяне към любими",
+  "removeFromFavorites": "Премахване от любими",
+  "addedToFavorites": "Добавено към любими",
+  "removedFromFavorites": "Премахнато от любими",
+  "copiedToClipboard": "Копирано в клипборда",
+  "contactCopiedToClipboard": "Контактът е копиран в клипборда",
+  "firstName": "Име",
+  "lastName": "Фамилия",
+  "phone": "Телефон",
+  "email": "Имейл",
+  "address": "Адрес",
+  "website": "Уебсайт",
+  "company": "Компания",
+  "jobTitle": "Длъжност",
+  "category": "Категория",
+  "categories": "Категории",
+  "notes": "Бележки",
+  "saveContact": "Запазване на контакт",
+  "saveChanges": "Запазване на промените",
+  "savingContact": "Контактът се запазва...",
+  "savingChanges": "Промените се запазват...",
+  "firstNameRequired": "Името е задължително",
+  "invalidEmail": "Въведете валиден имейл",
+  "invalidWebsite": "Въведете валиден уебсайт",
+  "contactUpdated": "Контактът е обновен",
+  "contactSaved": "Контактът е запазен",
+  "failedToSaveContact": "Контактът не можа да бъде запазен",
+  "deleteContact": "Изтриване на контакт",
+  "confirmDeleteContact": "Сигурни ли сте, че искате да изтриете {name}?",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "Търсене на тагове...",
+  "createTag": "Създаване на таг",
+  "editTag": "Редактиране на таг",
+  "tagName": "Име на таг",
+  "enterTagName": "Въведете име на таг",
+  "tagNameRequired": "Името на тага е задължително",
+  "tagNameTooLong": "Името на тага трябва да е до 50 знака",
+  "color": "Цвят",
+  "tagPreview": "Преглед на таг",
+  "update": "Обновяване",
+  "tagCreated": "Тагът \"{name}\" е създаден",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "Тагът \"{name}\" е обновен",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "Тагът \"{name}\" е изтрит",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "Тагът не можа да бъде създаден: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "Тагът не можа да бъде обновен: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "Тагът не можа да бъде изтрит: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "Изтриване на таг",
+  "confirmDeleteTag": "Сигурни ли сте, че искате да изтриете \"{name}\"?",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "Този таг се използва от {count, plural, =1{1 контакт} other{{count} контакта}}. Той ще бъде премахнат от всички контакти.",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "Все още няма тагове",
+  "noTagsFound": "Не са намерени тагове",
+  "createFirstTag": "Създайте първия си таг, за да организирате контактите",
+  "tryDifferentSearch": "Опитайте с друга дума за търсене",
+  "tagContactCount": "{count, plural, =0{0 контакта} =1{1 контакт} other{{count} контакта}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "Търсене или създаване на тагове",
+  "selectedTags": "Избрани тагове",
+  "availableTags": "Налични тагове",
+  "createTagNamed": "Създаване на \"{name}\"",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "Лично",
+  "categoryWork": "Работа",
+  "categoryFamily": "Семейство",
+  "categoryFriends": "Приятели",
+  "categoryBusiness": "Бизнес",
+  "xlsxExportStylePremium": "Стил за експортиране XLSX (Premium)",
+  "xlsxStyleStandardLight": "Стандартен светъл",
+  "xlsxStyleDarkMode": "Тъмен режим",
+  "xlsxStyleCorporateBlue": "Корпоративно синьо",
+  "xlsxStyleEmeraldGreen": "Смарагдово зелено",
+  "xlsxStyleMidnightPurple": "Полунощно лилаво",
+  "xlsxStyleOceanTeal": "Океанско синьо-зелено",
+  "xlsxStyleRoseGold": "Розово злато",
+  "exportContactsDialog": "NetBase ще запази Excel файл (.xlsx) в:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nФайлът съдържа листовете Contacts и Tags.",
+  "importContactsDialog": "Импортирайте най-новия Excel файл (.xlsx) от локалната папка NetBase.\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nМожете също да изберете конкретен XLSX файл ръчно.",
+  "exportingContacts": "Контактите се експортират...",
+  "importingContacts": "Контактите се импортират...",
+  "contactsExportedTo": "Контактите са експортирани в {path}",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "Експортът е неуспешен: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "Импортът е неуспешен: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "Резултати от импорта",
+  "totalContactsProcessed": "Общо обработени контакти: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "Успешно импортирани: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "Грешки: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "Подробности за грешката:",
+  "andMoreErrors": "... и още {count} грешки",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "Импортът е завършен: импортирани са {success}/{total} контакта",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}

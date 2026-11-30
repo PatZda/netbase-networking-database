@@ -1,0 +1,330 @@
+{
+  "@@locale": "ru",
+  "appTitle": "NetBase",
+  "home": "Главная",
+  "addContact": "Добавить контакт",
+  "editContact": "Редактировать контакт",
+  "tags": "Теги",
+  "settings": "Настройки",
+  "appearance": "Внешний вид",
+  "language": "Язык",
+  "systemDefault": "Системный язык",
+  "followsDeviceLanguage": "Использует язык устройства",
+  "darkMode": "Тёмный режим",
+  "enabled": "Включено",
+  "disabled": "Отключено",
+  "xlsxExportStyle": "Стиль экспорта XLSX",
+  "premiumAppearance": "Премиальный внешний вид",
+  "premium": "Premium",
+  "upgradeToPremium": "Get Premium for less",
+  "premiumDescription": "Unlock unlimited contacts, Google Drive backup, all XLSX styles, and future updates.",
+  "premiumLaunchOffer": "Launch offer: Premium Lifetime now for less.",
+  "premiumPriceInfo": "Today: {price}. Regular price later: 79.99 zł.",
+  "freeVsPremium": "Free vs Premium",
+  "freeContactsLimit": "Free: up to 10 contacts",
+  "freeGoogleDriveLocked": "Free: Google Drive backup locked",
+  "freeStandardXlsxOnly": "Free: Standard Light XLSX style only",
+  "premiumUnlimitedContacts": "Premium: unlimited contacts",
+  "premiumGoogleDrive": "Premium: Google Drive backup and restore",
+  "premiumAllXlsxStyles": "Premium: all XLSX styles",
+  "premiumFutureUpdates": "Premium: future updates included",
+  "buyPremium": "Buy Premium",
+  "restorePurchases": "Restore purchases",
+  "premiumActive": "Premium active",
+  "loading": "Loading...",
+  "premiumRequired": "Premium required",
+  "contactLimitReachedMessage": "The free version lets you save up to 10 contacts. Upgrade to Premium to keep adding contacts.",
+  "googleDrivePremiumMessage": "Google Drive backup is available in Premium.",
+  "xlsxStylePremiumMessage": "Additional XLSX styles are available in Premium.",
+  "googleDrive": "Google Drive",
+  "connectGoogleDrive": "Подключить Google Drive",
+  "createBackupAndEnableAutoBackup": "Создать файл резервной копии и включить автоbackup",
+  "googleDriveError": "Ошибка Google Drive",
+  "googleDriveConnected": "Google Drive подключён",
+  "connectedAccount": "Подключённый аккаунт",
+  "autoBackup": "Автоматическое резервное копирование",
+  "backupNow": "Создать резервную копию",
+  "saveCurrentXlsxToGoogleDrive": "Сохранить текущий XLSX в Google Drive",
+  "restoreFromGoogleDrive": "Восстановить из Google Drive",
+  "importNewestXlsxFromGoogleDrive": "Импортировать последний XLSX из Google Drive",
+  "disconnectGoogleDrive": "Отключить Google Drive",
+  "turnsOffAutoBackup": "Отключает автоматическое резервное копирование на этом устройстве",
+  "lastDriveWarning": "Последнее предупреждение Drive",
+  "dataManagement": "Управление данными",
+  "exportContacts": "Экспорт контактов",
+  "importContacts": "Импорт контактов",
+  "saveXlsxToLocalNetBaseFolder": "Сохранить XLSX в локальную папку NetBase",
+  "importLatestXlsxFromNetBaseFolder": "Импортировать последний XLSX из папки NetBase",
+  "statistics": "Статистика",
+  "totalContacts": "Всего контактов",
+  "favoriteContacts": "Избранные контакты",
+  "totalTags": "Всего тегов",
+  "about": "О приложении",
+  "appVersion": "Версия приложения",
+  "privacyPolicy": "Политика конфиденциальности",
+  "helpAndSupport": "Помощь и поддержка",
+  "privacyPolicyBody": "Политика конфиденциальности NetBase\n\n1. Сбор данных\nNetBase хранит ваши контактные данные локально на вашем устройстве. Мы не собираем и не передаём ваши персональные данные на внешние серверы.\n\n2. Хранение данных\nВсе данные контактов хранятся локально в базе данных SQLite. Необязательное резервное копирование в Google Drive требует вашего явного согласия.\n\n3. Разрешения\nПриложение может запрашивать разрешения на доступ к контактам, хранилищу и камере для полноценной работы.\n\n4. Сторонние сервисы\nИнтеграция с Google Drive является необязательной и регулируется политикой конфиденциальности Google.",
+  "helpAndSupportBody": "Помощь NetBase\n\nНачало работы:\n• Нажмите кнопку +, чтобы добавить первый контакт\n• Используйте теги, чтобы организовать контакты по интересам или группам\n• Смахните контакт влево, чтобы добавить его в избранное\n• Смахните контакт вправо, чтобы удалить его\n\nВозможности:\n• Поиск контактов по имени, email или телефону\n• Фильтрация по категориям и тегам\n• Поддержка тёмной и светлой темы\n• Локальное хранение данных для приватности\n\nНужна дополнительная помощь?\nСвяжитесь с нами: pat.zdziabek@gmail.com",
+  "cancel": "Отмена",
+  "ok": "OK",
+  "delete": "Удалить",
+  "close": "Закрыть",
+  "edit": "Редактировать",
+  "share": "Поделиться",
+  "save": "Сохранить",
+  "retry": "Повторить",
+  "undo": "Отменить",
+  "favorite": "Избранное",
+  "unfavorite": "Убрать из избранного",
+  "chooseFile": "Выбрать файл",
+  "importLatest": "Импортировать последний",
+  "export": "Экспорт",
+  "import": "Импорт",
+  "contactsCount": "{count, plural, =0{0 контактов} =1{1 контакт} few{{count} контакта} many{{count} контактов} other{{count} контакта}}",
+  "@contactsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchContacts": "Поиск контактов...",
+  "clearSearch": "Очистить поиск",
+  "showAllContacts": "Показать все контакты",
+  "showFavoritesOnly": "Показать только избранные",
+  "errorLoadingContacts": "Ошибка загрузки контактов",
+  "noContactsFound": "Контакты не найдены",
+  "noContactsYet": "Контактов пока нет",
+  "tryAdjustingFilters": "Попробуйте изменить фильтры",
+  "addFirstContactToStart": "Добавьте первый контакт, чтобы начать",
+  "contactDeleted": "{name} удалён",
+  "@contactDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "contactSavedMessage": "{isEditing, select, true{{name} обновлён} false{{name} успешно добавлен} other{{name} сохранён}}",
+  "@contactSavedMessage": {
+    "placeholders": {
+      "name": {},
+      "isEditing": {}
+    }
+  },
+  "failedToSaveContactAction": "{isEditing, select, true{Не удалось обновить контакт: {error}} false{Не удалось добавить контакт: {error}} other{Не удалось сохранить контакт: {error}}}",
+  "@failedToSaveContactAction": {
+    "placeholders": {
+      "error": {},
+      "isEditing": {}
+    }
+  },
+  "basicInformation": "Основная информация",
+  "contactInformation": "Контактная информация",
+  "socialMedia": "Социальные сети",
+  "noSocialLinksAdded": "Ссылки на соцсети не добавлены",
+  "addSocialLink": "Добавить ссылку на соцсеть",
+  "editSocialLink": "Редактировать ссылку на соцсеть",
+  "platform": "Платформа",
+  "customPlatformName": "Название платформы",
+  "profileUrl": "URL профиля",
+  "urlCannotBeEmpty": "URL не может быть пустым",
+  "other": "Другое",
+  "workInformation": "Рабочая информация",
+  "organization": "Организация",
+  "additionalInformation": "Дополнительная информация",
+  "addToFavorites": "Добавить в избранное",
+  "removeFromFavorites": "Удалить из избранного",
+  "addedToFavorites": "Добавлено в избранное",
+  "removedFromFavorites": "Удалено из избранного",
+  "copiedToClipboard": "Скопировано в буфер обмена",
+  "contactCopiedToClipboard": "Контакт скопирован в буфер обмена",
+  "firstName": "Имя",
+  "lastName": "Фамилия",
+  "phone": "Телефон",
+  "email": "Email",
+  "address": "Адрес",
+  "website": "Веб-сайт",
+  "company": "Компания",
+  "jobTitle": "Должность",
+  "category": "Категория",
+  "categories": "Категории",
+  "notes": "Заметки",
+  "saveContact": "Сохранить контакт",
+  "saveChanges": "Сохранить изменения",
+  "savingContact": "Сохранение контакта...",
+  "savingChanges": "Сохранение изменений...",
+  "firstNameRequired": "Имя обязательно",
+  "invalidEmail": "Введите корректный email",
+  "invalidWebsite": "Введите корректный веб-сайт",
+  "contactUpdated": "Контакт обновлён",
+  "contactSaved": "Контакт сохранён",
+  "failedToSaveContact": "Не удалось сохранить контакт",
+  "deleteContact": "Удалить контакт",
+  "confirmDeleteContact": "Вы уверены, что хотите удалить {name}?",
+  "@confirmDeleteContact": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "searchTags": "Поиск тегов...",
+  "createTag": "Создать тег",
+  "editTag": "Редактировать тег",
+  "tagName": "Название тега",
+  "enterTagName": "Введите название тега",
+  "tagNameRequired": "Название тега обязательно",
+  "tagNameTooLong": "Название тега должно быть не длиннее 50 символов",
+  "color": "Цвет",
+  "tagPreview": "Предпросмотр тега",
+  "update": "Обновить",
+  "tagCreated": "Тег \"{name}\" создан",
+  "@tagCreated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUpdated": "Тег \"{name}\" обновлён",
+  "@tagUpdated": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagDeleted": "Тег \"{name}\" удалён",
+  "@tagDeleted": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "failedToCreateTag": "Не удалось создать тег: {error}",
+  "@failedToCreateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToUpdateTag": "Не удалось обновить тег: {error}",
+  "@failedToUpdateTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "failedToDeleteTag": "Не удалось удалить тег: {error}",
+  "@failedToDeleteTag": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "deleteTag": "Удалить тег",
+  "confirmDeleteTag": "Вы уверены, что хотите удалить \"{name}\"?",
+  "@confirmDeleteTag": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "tagUsedByContacts": "Этот тег используется в {count, plural, =1{1 контакте} few{{count} контактах} many{{count} контактах} other{{count} контакта}}. Он будет удалён из всех контактов.",
+  "@tagUsedByContacts": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "noTagsYet": "Тегов пока нет",
+  "noTagsFound": "Теги не найдены",
+  "createFirstTag": "Создайте первый тег, чтобы организовать контакты",
+  "tryDifferentSearch": "Попробуйте другой поисковый запрос",
+  "tagContactCount": "{count, plural, =0{0 контактов} =1{1 контакт} few{{count} контакта} many{{count} контактов} other{{count} контакта}}",
+  "@tagContactCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "searchOrCreateTags": "Найти или создать теги",
+  "selectedTags": "Выбранные теги",
+  "availableTags": "Доступные теги",
+  "createTagNamed": "Создать \"{name}\"",
+  "@createTagNamed": {
+    "placeholders": {
+      "name": {}
+    }
+  },
+  "categoryPersonal": "Личное",
+  "categoryWork": "Работа",
+  "categoryFamily": "Семья",
+  "categoryFriends": "Друзья",
+  "categoryBusiness": "Бизнес",
+  "xlsxExportStylePremium": "Стиль экспорта XLSX (Premium)",
+  "xlsxStyleStandardLight": "Стандартный светлый",
+  "xlsxStyleDarkMode": "Тёмный режим",
+  "xlsxStyleCorporateBlue": "Корпоративный синий",
+  "xlsxStyleEmeraldGreen": "Изумрудный зелёный",
+  "xlsxStyleMidnightPurple": "Полуночный фиолетовый",
+  "xlsxStyleOceanTeal": "Океанский тиал",
+  "xlsxStyleRoseGold": "Розовое золото",
+  "exportContactsDialog": "NetBase сохранит файл Excel (.xlsx) в:\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nФайл содержит листы Contacts и Tags.",
+  "importContactsDialog": "Импортируйте последний файл Excel (.xlsx) из локальной папки NetBase.\n\nAndroid: Downloads/NetBase\niPhone: Files > On My iPhone > NetBase > NetBase\n\nВы также можете выбрать конкретный XLSX-файл вручную.",
+  "exportingContacts": "Экспорт контактов...",
+  "importingContacts": "Импорт контактов...",
+  "contactsExportedTo": "Контакты экспортированы в {path}",
+  "@contactsExportedTo": {
+    "placeholders": {
+      "path": {}
+    }
+  },
+  "exportFailed": "Ошибка экспорта: {error}",
+  "@exportFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importFailed": "Ошибка импорта: {error}",
+  "@importFailed": {
+    "placeholders": {
+      "error": {}
+    }
+  },
+  "importResults": "Результаты импорта",
+  "totalContactsProcessed": "Всего обработано контактов: {count}",
+  "@totalContactsProcessed": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "successfullyImported": "Успешно импортировано: {count}",
+  "@successfullyImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errors": "Ошибки: {count}",
+  "@errors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "errorDetails": "Подробности ошибки:",
+  "andMoreErrors": "... и ещё {count} ошибок",
+  "@andMoreErrors": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "importCompleted": "Импорт завершён: импортировано {success}/{total} контактов",
+  "@importCompleted": {
+    "placeholders": {
+      "success": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  }
+}
